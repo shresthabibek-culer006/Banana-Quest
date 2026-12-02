@@ -7,3 +7,4 @@
 - 2026-12-02 v1.2.4: Converted Play difficulty cards into spacious full-width vertical list rows (1 card per line across the container width) with clean mobile wrapping at 360px.
 - 2026-12-02 v1.3.0: Compact `100dvh` one-screen desktop layout (zero page scroll), slim green-tinted translucent navbar (`56px` desktop / `52px` mobile) and matching footer (`36px`), horizontal leaderboard trophy header, and inner-scrollable tables with sticky headers.
 - 2026-12-02 v1.3.1: Removed page footers across all views and increased navbar height (`68px` desktop / `60px` mobile), brand logo, link typography (`15.5px`), and icon sizes (`19px` nav / `22px` mobile toggle).
+- 2026-12-02 v1.3.2: Enhanced Home hero aesthetics with larger typography, warm banana-gold title accent, concentric mascot halo rings, bigger CTA controls, and three highlight pills (`3 Timed Tiers`, `Streak Combos`, `Live Top 10`) while keeping `.bg-scene` and the navbar unchanged.
