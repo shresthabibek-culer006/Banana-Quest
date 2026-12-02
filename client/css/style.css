@@ -171,7 +171,7 @@ svg {
 }
 
 /* ==========================================
-   SLIM STICKY NAVIGATION BAR
+   STICKY NAVIGATION BAR
    ========================================== */
 .navbar {
   position: sticky;
@@ -190,10 +190,10 @@ svg {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 56px;
-  padding-top: 8px;
-  padding-bottom: 8px;
-  gap: 14px;
+  height: 68px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  gap: 16px;
   position: relative;
 }
 
@@ -201,11 +201,11 @@ svg {
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
-  min-height: 36px;
+  min-height: 44px;
 }
 
 .brand-logo-img {
-  height: 30px;
+  height: 36px;
   width: auto;
 }
 
@@ -228,6 +228,11 @@ svg {
   border-color: var(--green-primary);
 }
 
+.navbar .mobile-menu-btn .lucide-icon {
+  width: 22px;
+  height: 22px;
+}
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -238,14 +243,20 @@ svg {
 .nav-link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  height: 36px;
-  padding: 0 14px;
+  gap: 8px;
+  height: 42px;
+  padding: 0 16px;
   border-radius: var(--radius-full);
-  font-size: 14px;
+  font-size: 15.5px;
   font-weight: 600;
   color: var(--text-primary);
   transition: background-color var(--transition-ui), color var(--transition-ui);
+}
+
+.navbar .nav-link .lucide-icon,
+.navbar .btn-logout .lucide-icon {
+  width: 19px;
+  height: 19px;
 }
 
 .nav-link:hover {
@@ -267,12 +278,12 @@ svg {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 36px;
-  padding: 0 18px;
+  height: 42px;
+  padding: 0 20px;
   border-radius: var(--radius-full);
   background-color: var(--green-primary);
   color: var(--white);
-  font-size: 14px;
+  font-size: 15.5px;
   font-weight: 600;
   transition: background-color var(--transition-ui), transform var(--transition-ui);
 }
@@ -286,27 +297,27 @@ svg {
 .user-badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  height: 36px;
-  padding: 3px 12px 3px 5px;
+  gap: 9px;
+  height: 42px;
+  padding: 4px 14px 4px 6px;
   border-radius: var(--radius-full);
   background-color: var(--white);
   border: 1px solid var(--nav-border);
   color: var(--green-deep);
-  font-size: 13px;
+  font-size: 14.5px;
   font-weight: 600;
 }
 
 .user-avatar-dot {
-  width: 26px;
-  height: 26px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   background-color: var(--green-primary);
   color: var(--white);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   flex-shrink: 0;
 }
@@ -314,14 +325,14 @@ svg {
 .btn-logout {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  height: 36px;
-  padding: 0 14px;
+  gap: 8px;
+  height: 42px;
+  padding: 0 16px;
   border-radius: var(--radius-full);
   border: 1.5px solid var(--nav-border);
   background-color: var(--white);
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: 14.5px;
   font-weight: 600;
   cursor: pointer;
   transition: border-color var(--transition-ui), background-color var(--transition-ui), color var(--transition-ui);
@@ -334,7 +345,7 @@ svg {
 }
 
 /* ==========================================
-   MAIN CONTENT & FOOTER
+   MAIN CONTENT
    ========================================== */
 .main-content {
   flex: 1;
@@ -404,22 +415,6 @@ svg {
 /* Pause decorative background drift while an active puzzle round is running */
 .bg-scene:has(#gameScreen[style*="display: block"])::before {
   animation-play-state: paused;
-}
-
-.footer {
-  background-color: var(--nav-bg);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-top: 1px solid var(--nav-border);
-  height: 36px;
-  padding: 6px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: var(--text-secondary);
-  font-size: 13px;
-  flex-shrink: 0;
 }
 
 /* ==========================================
@@ -2079,8 +2074,12 @@ svg {
 
 @media (max-width: 768px) {
   .nav-container {
-    height: 52px;
-    padding: 6px 0;
+    height: 60px;
+    padding: 8px 0;
+  }
+
+  .brand-logo-img {
+    height: 32px;
   }
 
   .bg-scene::before {
@@ -2156,13 +2155,6 @@ svg {
 
   .card {
     padding: 18px 16px;
-  }
-
-  .footer {
-    height: auto;
-    min-height: 36px;
-    padding: 8px 16px;
-    font-size: 13px;
   }
 }
 
