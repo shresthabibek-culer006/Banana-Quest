@@ -1,12 +1,12 @@
 <!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
   <rect width="64" height="64" rx="16" fill="#0B3D2E"/>
-  <g transform="translate(6, 6) scale(0.8125)">
-    <path d="M12 46C18 55 34 57 47 45C56 36 58 22 54 13C53 11 50 11 49 13C46 21 39 29 29 35C21 39 14 42 12 46Z" fill="#FFC83D"/>
-    <path d="M15 48C23 55 37 54 47 45C53 39 56 30 55 21C51 31 44 38 35 43C27 47 20 48 15 48Z" fill="#F5A623"/>
-    <path d="M23 41C31 38 39 32 45 24" stroke="#FFF4C2" stroke-width="3" stroke-linecap="round"/>
-    <path d="M54 13L57 8C57.6 7 57 6 55.8 6.2L51.5 8.5C50.5 9.2 50 10.5 50.8 11.8L54 13Z" fill="#7A5230"/>
-    <circle cx="12.5" cy="46.5" r="2.2" fill="#7A5230"/>
-    <path d="M19 14L21 19L26 21L21 23L19 28L17 23L12 21L17 19Z" fill="#00C569"/>
+  <g transform="translate(5, 5) scale(0.84375)">
+    <path d="M44 10C37 10 32 14 31 20C37 20 43 16 44 10Z" fill="#00C569"/>
+    <path d="M12 43C15 53 31 58 45 48C55 40 58 25 53 13C51 11 47 12 46 15C44 25 36 33 25 37C18 39 13 40 12 43Z" fill="#FFC83D"/>
+    <path d="M14 46C21 55 35 56 46 48C54 41 57 29 54 18C51 29 44 37 33 42C25 45 18 46 14 46Z" fill="#F5A623"/>
+    <path d="M23 39C33 36 41 30 46 21" stroke="#FFF5C2" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M53 13L56 7C56.6 5.8 55.6 4.8 54.4 5.2L49.5 7.4C48.4 8 48 9.6 49 11L53 13Z" fill="#7A5230"/>
+    <path d="M12 43C10.5 44.2 10.2 46.2 11.4 47.4C12.6 48.5 14.4 48.2 15.2 46.8C13.8 45.8 12.8 44.6 12 43Z" fill="#4E342E"/>
   </g>
 </svg>

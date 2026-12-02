@@ -1,4 +1,6 @@
 
+// Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1.
+
 /**
  * Banana Quest — Core Game Engine
  * Themes: Event-Driven Programming, Virtual Identity, Interoperability
@@ -83,15 +85,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if (startGameBtn) {
+      const playIcon = '<span class="lucide-icon icon-md" style="--icon-url: url(\'/assets/icons/play.svg\');"></span>';
       if (diff === "easy") {
-        startGameBtn.innerHTML = "START APPRENTICE QUEST 🌴";
-        startGameBtn.style.background = "linear-gradient(135deg, #00E676, #00B0FF)";
+        startGameBtn.innerHTML = `${playIcon}<span>Start Easy Quest</span>`;
       } else if (diff === "hard") {
-        startGameBtn.innerHTML = "ENTER SILVERBACK INFERNO 🔥";
-        startGameBtn.style.background = "linear-gradient(135deg, #FF1744, #FF9100)";
+        startGameBtn.innerHTML = `${playIcon}<span>Start Hard Quest</span>`;
       } else {
-        startGameBtn.innerHTML = "START QUEST 🍌";
-        startGameBtn.style.background = "linear-gradient(135deg, #FFD600, #FF9100)";
+        startGameBtn.innerHTML = `${playIcon}<span>Start Medium Quest</span>`;
       }
     }
   }
@@ -330,7 +330,7 @@ function processAnswerResult(result) {
     updateHUD();
 
     statusMsg.className = "game-status-msg success pop-anim";
-    statusMsg.textContent = `Correct! 🍌 +${gainedPoints} pts${gameState.streak > 1 ? ` (${gameState.streak}x Streak!)` : ''}`;
+    statusMsg.textContent = `Correct! +${gainedPoints} pts${gameState.streak > 1 ? ` (${gameState.streak}x Streak!)` : ''}`;
 
     setTimeout(loadPuzzle, 1000);
   } else {
@@ -346,9 +346,9 @@ function processAnswerResult(result) {
 
     statusMsg.className = "game-status-msg error";
     if (result.timeout) {
-      statusMsg.textContent = `Time's up! ⏰ Solution was ${result.solution}. -1 Life`;
+      statusMsg.textContent = `Time's up! Solution was ${result.solution}. -1 Life`;
     } else {
-      statusMsg.textContent = `Wrong! ❌ Solution was ${result.solution}. -1 Life`;
+      statusMsg.textContent = `Wrong! Solution was ${result.solution}. -1 Life`;
     }
 
     if (gameState.lives <= 0) {
@@ -409,7 +409,7 @@ async function saveScoreToServer(score, difficulty, correctAnswers) {
 
     if (response.ok) {
       saveNotice.style.color = "var(--success-green)";
-      saveNotice.textContent = "Score saved to leaderboard! 🏆";
+      saveNotice.textContent = "Score saved to leaderboard!";
     } else {
       saveNotice.style.color = "var(--error-red)";
       saveNotice.textContent = "Could not record score to leaderboard.";

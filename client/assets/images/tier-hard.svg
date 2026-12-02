@@ -1,0 +1,15 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- Back banana in bunch -->
+  <path d="M18 74C24 91 51 98 74 82C90 70 94 46 86 27C83 24 77 25 75 30C71 45 59 58 41 65C30 69 21 70 18 74Z" fill="#F5A623"/>
+  <!-- Middle banana in bunch -->
+  <path d="M27 83C34 99 61 106 84 89C99 77 104 52 95 31C92 27 86 29 84 34C80 50 68 64 50 72C39 77 30 78 27 83Z" fill="#FFC83D"/>
+  <!-- Front banana in bunch -->
+  <path d="M36 91C45 105 71 110 92 94C106 82 110 58 101 37C98 33 92 35 90 40C86 55 75 68 58 76C47 82 39 85 36 91Z" fill="#FFD966"/>
+  <path d="M41 95C53 106 75 107 92 94C103 84 107 66 103 48C98 65 88 77 71 85C59 91 49 94 41 95Z" fill="#F5A623"/>
+  <!-- Shared bunch stem -->
+  <path d="M84 26L93 15C95 13 98 14 98 17L103 36L86 32L84 26Z" fill="#7A5230"/>
+  <!-- Flame / lightning bolt accent -->
+  <path d="M36 22L24 41H34L30 56L45 36H35L36 22Z" fill="#FF7A2F"/>
+  <path d="M35 26L28 39H35L33 49L41 37H34L35 26Z" fill="#FFC83D"/>
+</svg>

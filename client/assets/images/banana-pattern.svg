@@ -1,0 +1,30 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" fill="none">
+  <!-- Soft light orbs -->
+  <circle cx="200" cy="180" r="170" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="1220" cy="240" r="210" fill="#FFC83D" fill-opacity="0.06"/>
+  <circle cx="720" cy="760" r="230" fill="#FFFFFF" fill-opacity="0.05"/>
+
+  <!-- Large decorative banana silhouettes (6% - 12% opacity) -->
+  <g transform="translate(80, 110) rotate(-18) scale(3.2)" opacity="0.1">
+    <path d="M12 43C15 53 31 58 45 48C55 40 58 25 53 13C51 11 47 12 46 15C44 25 36 33 25 37C18 39 13 40 12 43Z" fill="#FFC83D"/>
+  </g>
+  <g transform="translate(1130, 80) rotate(24) scale(2.8)" opacity="0.09">
+    <path d="M12 43C15 53 31 58 45 48C55 40 58 25 53 13C51 11 47 12 46 15C44 25 36 33 25 37C18 39 13 40 12 43Z" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(1150, 620) rotate(-26) scale(3.4)" opacity="0.1">
+    <path d="M12 43C15 53 31 58 45 48C55 40 58 25 53 13C51 11 47 12 46 15C44 25 36 33 25 37C18 39 13 40 12 43Z" fill="#FFC83D"/>
+  </g>
+  <g transform="translate(160, 620) rotate(22) scale(2.6)" opacity="0.08">
+    <path d="M12 43C15 53 31 58 45 48C55 40 58 25 53 13C51 11 47 12 46 15C44 25 36 33 25 37C18 39 13 40 12 43Z" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(650, 70) rotate(12) scale(2.1)" opacity="0.07">
+    <path d="M12 43C15 53 31 58 45 48C55 40 58 25 53 13C51 11 47 12 46 15C44 25 36 33 25 37C18 39 13 40 12 43Z" fill="#FFC83D"/>
+  </g>
+
+  <!-- Large banana-leaf / palm-leaf botanical shapes -->
+  <path d="M-40 540C70 430 210 410 320 470C220 545 90 585 -40 540Z" fill="#FFFFFF" fill-opacity="0.07"/>
+  <path d="M-20 480C80 350 230 315 355 370C255 450 110 500 -20 480Z" fill="#00C569" fill-opacity="0.12"/>
+  <path d="M1480 410C1350 320 1200 315 1090 385C1210 445 1355 465 1480 410Z" fill="#FFFFFF" fill-opacity="0.07"/>
+  <path d="M1460 490C1330 445 1210 470 1130 560C1255 570 1375 550 1460 490Z" fill="#00C569" fill-opacity="0.11"/>
+</svg>

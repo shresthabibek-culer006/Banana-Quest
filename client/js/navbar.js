@@ -1,10 +1,10 @@
 // Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1.
 
 /**
- * UI-Only Navbar Mobile Menu & Password Visibility Toggle
+ * UI-Only Navbar Mobile Menu, Password Eye Toggle, and Accessible Difficulty Card Keyboard Support
  */
 
-// EVENT: Delegated click listener for mobile menu toggle and password visibility eyes
+// EVENT: Delegated click listener for mobile menu toggle, password eyes, and radio aria-checked sync
 document.addEventListener("click", (e) => {
   const menuBtn = e.target.closest("#mobileMenuBtn");
   if (menuBtn) {
@@ -36,6 +36,14 @@ document.addEventListener("click", (e) => {
     }
   }
 
+  // Sync aria-checked for role="radio" difficulty cards when clicked
+  const clickedDiffCard = e.target.closest(".diff-card");
+  if (clickedDiffCard) {
+    document.querySelectorAll(".diff-card").forEach((card) => {
+      card.setAttribute("aria-checked", String(card === clickedDiffCard));
+    });
+  }
+
   // UI-only password show/hide eye toggle on auth forms
   const eyeBtn = e.target.closest("[data-toggle-password]");
   if (eyeBtn) {
@@ -53,5 +61,14 @@ document.addEventListener("click", (e) => {
         showing ? "url('/assets/icons/eye.svg')" : "url('/assets/icons/eye-off.svg')"
       );
     }
+  }
+});
+
+// EVENT: Keyboard accessibility (Enter / Space) for difficulty tier radio cards
+document.addEventListener("keydown", (e) => {
+  const diffCard = e.target.closest(".diff-card");
+  if (diffCard && (e.key === "Enter" || e.key === " ")) {
+    e.preventDefault();
+    diffCard.click();
   }
 });

@@ -1,4 +1,4 @@
-
+// Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1.
 
 /**
  * Leaderboard Client Controller
@@ -38,9 +38,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     // Populate rows
     tbody.innerHTML = list.map((item) => {
       let rankHtml = `<span class="rank-badge">${item.rank}</span>`;
-      if (item.rank === 1) rankHtml = `<span class="rank-badge rank-1">🥇 1</span>`;
-      else if (item.rank === 2) rankHtml = `<span class="rank-badge rank-2">🥈 2</span>`;
-      else if (item.rank === 3) rankHtml = `<span class="rank-badge rank-3">🥉 3</span>`;
+      if (item.rank === 1) rankHtml = `<span class="rank-badge rank-1"><span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/award.svg');"></span><span>1</span></span>`;
+      else if (item.rank === 2) rankHtml = `<span class="rank-badge rank-2"><span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/award.svg');"></span><span>2</span></span>`;
+      else if (item.rank === 3) rankHtml = `<span class="rank-badge rank-3"><span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/award.svg');"></span><span>3</span></span>`;
 
       const formattedDate = item.date ? new Date(item.date).toLocaleDateString(undefined, {
         year: "numeric",
