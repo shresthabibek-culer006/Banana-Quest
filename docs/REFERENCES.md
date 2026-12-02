@@ -56,5 +56,5 @@ This project relies on the following third-party libraries, services, and extern
 
 ### 8. Custom Banana Quest SVG Assets
 - **Author:** Student Developer + Antigravity (AI) (drawn as original flat geometric SVG artwork for CIS046-3 Assignment 1)
-- **Files Created:** `client/assets/images/logo-full.svg`, `client/assets/images/logo-icon.svg`, `client/assets/images/favicon.svg`, `client/assets/images/trophy.svg`, `client/assets/images/empty-state.svg`.
+- **Files Created:** `client/assets/images/logo-full.svg`, `client/assets/images/logo-icon.svg`, `client/assets/images/favicon.svg`, `client/assets/images/trophy.svg`, `client/assets/images/empty-state.svg`, `client/assets/images/banana-pattern.svg`, `client/assets/images/tier-easy.svg`, `client/assets/images/tier-medium.svg`, `client/assets/images/tier-hard.svg`.
 - **Purpose:** Brand identity, navigation logo, browser favicon, game-over/leaderboard trophy header, and empty-state illustration.
