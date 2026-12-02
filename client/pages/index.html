@@ -1,150 +1,42 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Banana Quest — Enterprise Math Puzzle Challenge</title>
+  <title>Banana Quest — Math Puzzle Challenge</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
   <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
-  <!-- Ambient Animated Glow Blobs (Pure CSS) -->
-  <div class="bg-decorations">
-    <div class="bg-blob bg-blob-1"></div>
-    <div class="bg-blob bg-blob-2"></div>
-    <div class="bg-blob bg-blob-3"></div>
-  </div>
-
+<body class="page-home">
   <!-- Dynamic Navigation Bar Mount Point -->
   <div id="navbarRoot"></div>
 
-  <main class="main-content">
+  <main class="main-content home-main">
     <div class="container">
-      
-      <!-- HERO SECTION -->
-      <section class="hero">
-        <!-- Custom Vector SVG Banana Quest Mascot -->
-        <svg class="banana-hero-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="80" cy="80" r="70" fill="url(#heroGlow)" opacity="0.6"/>
-          <!-- Sparkles -->
-          <path d="M40 30L44 38L52 42L44 46L40 54L36 46L28 42L36 38Z" fill="#FFF176" opacity="0.9"/>
-          <path d="M125 45L128 50L134 53L128 56L125 61L122 56L116 53L122 50Z" fill="#FFD54F" opacity="0.8"/>
-          <path d="M110 120L112 124L116 126L112 128L110 132L108 128L104 126L108 124Z" fill="#FFE082" opacity="0.8"/>
-          <!-- Banana Body -->
-          <path d="M42 118C52 128 85 132 115 106C132 91 138 68 135 48C134 42 128 40 124 44C118 50 102 62 82 72C60 82 46 98 42 118Z" fill="url(#heroBananaMain)" stroke="#D48800" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M48 114C56 122 84 124 108 102C122 90 127 72 126 56C112 68 96 78 76 86C58 94 50 104 48 114Z" fill="url(#heroBananaShine)"/>
-          <path d="M135 48L144 38C145 37 144 34 142 34C138 34 133 36 129 40L124 44" fill="#689F38" stroke="#33691E" stroke-width="2.5" stroke-linecap="round"/>
-          <!-- Sunglasses -->
-          <rect x="85" y="55" width="22" height="15" rx="5" fill="#14141A" stroke="#FFE082" stroke-width="2" transform="rotate(-18 85 55)"/>
-          <rect x="106" y="48" width="22" height="15" rx="5" fill="#14141A" stroke="#FFE082" stroke-width="2" transform="rotate(-18 106 48)"/>
-          <line x1="102" y1="52" x2="108" y2="50" stroke="#FFE082" stroke-width="2.5" stroke-linecap="round"/>
-          <line x1="88" y1="54" x2="94" y2="64" stroke="rgba(255,255,255,0.7)" stroke-width="1.8" stroke-linecap="round"/>
-          <line x1="109" y1="47" x2="115" y2="57" stroke="rgba(255,255,255,0.7)" stroke-width="1.8" stroke-linecap="round"/>
-          <defs>
-            <radialGradient id="heroGlow" cx="0.5" cy="0.5" r="0.5">
-              <stop offset="0%" stop-color="#FFD54F" stop-opacity="0.65"/>
-              <stop offset="60%" stop-color="#FF9800" stop-opacity="0.2"/>
-              <stop offset="100%" stop-color="#FF9800" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="heroBananaMain" x1="42" y1="120" x2="135" y2="45" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FF9800"/>
-              <stop offset="35%" stop-color="#FFC107"/>
-              <stop offset="70%" stop-color="#FFEB3B"/>
-              <stop offset="100%" stop-color="#FFF59D"/>
-            </linearGradient>
-            <linearGradient id="heroBananaShine" x1="50" y1="110" x2="125" y2="60" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFF9C4" stop-opacity="0.75"/>
-              <stop offset="50%" stop-color="#FFEE58" stop-opacity="0.4"/>
-              <stop offset="100%" stop-color="#FFD54F" stop-opacity="0.1"/>
-            </linearGradient>
-          </defs>
-        </svg>
+      <section class="hero-minimal">
+        <div class="hero-illustration">
+          <img src="/assets/images/logo-icon.svg" alt="Banana Quest Mascot" class="hero-banana-img">
+          <div class="hero-trophy-badge" aria-hidden="true">
+            <img src="/assets/images/trophy.svg" alt="" width="34" height="34">
+          </div>
+        </div>
 
         <h1 class="hero-title">Banana Quest</h1>
-        <p class="hero-subtitle">
-          Solve dynamic mathematical puzzles powered by the Banana API, race against an active server-verified countdown clock, protect your 3 lives, and rule the global enterprise leaderboard.
-        </p>
+        <p class="hero-subtitle">Solve visual math puzzles against the clock and climb the leaderboard.</p>
 
-        <div class="hero-actions">
-          <a href="/game.html" class="btn btn-arcade">Start Quest 🍌</a>
-          <a href="/leaderboard.html" class="btn btn-secondary">Global Leaderboard 🏆</a>
+        <div>
+          <a href="/game.html" class="btn btn-primary hero-play-btn">
+            <span class="lucide-icon icon-md" style="--icon-url: url('/assets/icons/play.svg');"></span>
+            <span>Play</span>
+          </a>
+        </div>
+
+        <div class="hero-secondary-links">
+          <a href="/login.html">Sign in</a>
+          <a href="/register.html">Sign up</a>
         </div>
       </section>
-
-      <!-- BENTO ARCHITECTURE SHOWCASE (THEMES 2, 3, 4 SHOWN DIFFERENTLY) -->
-      <section class="bento-grid">
-        <!-- BENTO HERO: Theme 3 Interoperability & Anti-Cheat Proxy -->
-        <div class="bento-card bento-hero">
-          <div>
-            <span class="bento-badge">Theme 3 &bull; Interoperability & Architecture</span>
-            <div class="bento-header">
-              <div class="bento-icon" style="color: #00E5FF;">🌐</div>
-              <div>
-                <h3>Banana API Anti-Cheat Proxy</h3>
-                <p>Architectured with an Express proxy to eliminate browser CORS restrictions while shielding puzzle solutions in server-side session memory.</p>
-              </div>
-            </div>
-
-            <!-- Visual Distributed Flow Diagram -->
-            <div class="bento-diagram">
-              <div class="bento-node">
-                <strong>Browser Client</strong>
-                <small>Receives Image Only</small>
-              </div>
-              <div class="bento-flow-arrow">➔</div>
-              <div class="bento-node highlight-node">
-                <strong style="color: #00E5FF;">Express Proxy</strong>
-                <small>Session Solution Secret</small>
-              </div>
-              <div class="bento-flow-arrow">➔</div>
-              <div class="bento-node">
-                <strong>Banana API</strong>
-                <small>Dr. Marc Conrad</small>
-              </div>
-            </div>
-          </div>
-
-          <div class="bento-pills">
-            <span class="bento-pill-item">🛡️ DevTools Inspection Cheat Defense</span>
-            <span class="bento-pill-item">⚡ Zero CORS Errors</span>
-            <span class="bento-pill-item">📡 RESTful HTTP/JSON</span>
-          </div>
-        </div>
-
-        <!-- BENTO CARD 2: Theme 2 Event-Driven Engine -->
-        <div class="bento-card bento-event">
-          <span class="bento-badge">Theme 2 &bull; Event-Driven</span>
-          <div class="bento-header">
-            <div class="bento-icon" style="color: #E040FB;">⚡</div>
-            <div>
-              <h3>Reactive Event Loop</h3>
-              <p>Precision 100ms timer intervals, Enter-key handlers, and reactive DOM updates drive immediate visual feedback and streak bonuses.</p>
-            </div>
-          </div>
-          <div class="bento-pills">
-            <span class="bento-pill-item">⏱ 100ms Clock Tick</span>
-            <span class="bento-pill-item">🍌 Lives Depletion Event</span>
-            <span class="bento-pill-item">🔥 Streak Multiplier</span>
-          </div>
-        </div>
-
-        <!-- BENTO CARD 3: Theme 4 Virtual Identity & Dual Auth -->
-        <div class="bento-card bento-auth">
-          <span class="bento-badge">Theme 4 &bull; Virtual Identity</span>
-          <div class="bento-header">
-            <div class="bento-icon" style="color: #FFD600;">🛡️</div>
-            <div>
-              <h3>Dual Identity Security</h3>
-              <p>Supports salted bcrypt password hashing alongside one-click Google OAuth federated virtual identity with signed HTTP-only cookies.</p>
-            </div>
-          </div>
-          <div class="bento-pills">
-            <span class="bento-pill-item">🔒 10 Salt Rounds Bcrypt</span>
-            <span class="bento-pill-item">🌐 Google OAuth Federated</span>
-            <span class="bento-pill-item">🍪 banana.sid (HttpOnly)</span>
-          </div>
-        </div>
-      </section>
-
     </div>
   </main>
 
@@ -155,5 +47,6 @@
   </footer>
 
   <script src="/js/nav.js"></script>
+  <script src="/js/navbar.js"></script>
 </body>
 </html>
