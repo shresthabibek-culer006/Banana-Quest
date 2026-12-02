@@ -1,0 +1,25 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- Handles -->
+  <path d="M32 28H20C14.5 28 11 32 11 38C11 49 19 56 31 56" stroke="#F5A623" stroke-width="7" stroke-linecap="round"/>
+  <path d="M88 28H100C105.5 28 109 32 109 38C109 49 101 56 89 56" stroke="#D98C16" stroke-width="7" stroke-linecap="round"/>
+  <!-- Cup body -->
+  <path d="M28 18H92V44C92 63 78 76 60 76C42 76 28 63 28 44V18Z" fill="#FFC83D"/>
+  <!-- Right half shade -->
+  <path d="M60 18H92V44C92 63 78 76 60 76V18Z" fill="#F5A623"/>
+  <!-- Cup top rim -->
+  <rect x="24" y="14" width="72" height="8" rx="4" fill="#FFD966"/>
+  <!-- Soft highlight -->
+  <path d="M36 27V44C36 53 41 60 48 64" stroke="#FFF6CC" stroke-width="4" stroke-linecap="round"/>
+  <!-- Cream star on front -->
+  <path d="M60 31L64.2 39.6L73.6 41L66.8 47.6L68.4 57L60 52.5L51.6 57L53.2 47.6L46.4 41L55.8 39.6L60 31Z" fill="#FFFBEB"/>
+  <!-- Stem -->
+  <rect x="53" y="75" width="14" height="19" fill="#F5A623"/>
+  <!-- Green ribbon wrapped around stem -->
+  <path d="M46 81L74 84L72 91L48 88Z" fill="#00C569"/>
+  <path d="M48 81L54 90L45 92Z" fill="#00A055"/>
+  <path d="M72 84L75 94L66 90Z" fill="#00A055"/>
+  <!-- Dark gold base -->
+  <rect x="38" y="94" width="44" height="7" rx="3.5" fill="#D98C16"/>
+  <rect x="32" y="101" width="56" height="9" rx="4.5" fill="#B8730B"/>
+</svg>

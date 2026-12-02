@@ -1,0 +1,13 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <circle cx="60" cy="60" r="52" fill="#E6F8EF"/>
+  <rect x="34" y="34" width="52" height="58" rx="10" fill="#FFFFFF" stroke="#00C569" stroke-width="3"/>
+  <rect x="44" y="48" width="32" height="5" rx="2.5" fill="#E5EAE7"/>
+  <rect x="44" y="60" width="24" height="5" rx="2.5" fill="#E5EAE7"/>
+  <rect x="44" y="72" width="18" height="5" rx="2.5" fill="#E5EAE7"/>
+  <g transform="translate(64, 58) scale(0.55)">
+    <path d="M12 46C18 55 34 57 47 45C56 36 58 22 54 13C53 11 50 11 49 13C46 21 39 29 29 35C21 39 14 42 12 46Z" fill="#FFC83D"/>
+    <path d="M15 48C23 55 37 54 47 45C53 39 56 30 55 21C51 31 44 38 35 43C27 47 20 48 15 48Z" fill="#F5A623"/>
+    <path d="M54 13L57 8C57.6 7 57 6 55.8 6.2L51.5 8.5C50.5 9.2 50 10.5 50.8 11.8L54 13Z" fill="#7A5230"/>
+  </g>
+</svg>
