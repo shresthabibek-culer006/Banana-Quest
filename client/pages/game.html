@@ -21,133 +21,106 @@
           <p class="play-setup-subtitle">Pick your pace, solve visual puzzles fast, and rack up streak points.</p>
         </div>
 
-        <!-- 3 LARGE TIER CARDS -->
+        <!-- 3 STAGGERED SWISS MOSAIC TIER CARDS -->
         <div class="difficulty-grid" role="radiogroup" aria-label="Difficulty selection">
-          <!-- Easy Tier -->
+          <!-- Easy Tier (Top-Left Light Card) -->
           <div class="diff-card" data-diff="easy" tabindex="0" role="radio" aria-checked="false">
             <span class="diff-check-badge" aria-hidden="true">
               <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/check.svg');"></span>
             </span>
 
-            <div class="tier-illustration-panel">
-              <img src="/assets/images/tier-easy.svg" alt="Fresh green banana illustration" class="tier-illustration-img">
-            </div>
-
-            <div class="diff-heading-row">
+            <div class="diff-card-top">
               <div class="diff-title">Easy</div>
               <div class="diff-role">Apprentice</div>
             </div>
 
-            <div class="diff-specs">
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/clock.svg');"></span>
-                  <span>Time per puzzle</span>
-                </span>
-                <strong>45s</strong>
+            <div class="diff-card-bottom">
+              <div class="diff-bottom-left">
+                <div class="diff-specs">
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Time</span>
+                    <strong>45s</strong>
+                  </div>
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Points</span>
+                    <strong>10 pts</strong>
+                  </div>
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Pace</span>
+                    <strong>Relaxed</strong>
+                  </div>
+                </div>
+                <div class="diff-select-btn">Select Easy</div>
               </div>
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/star.svg');"></span>
-                  <span>Base points</span>
-                </span>
-                <strong>10 pts</strong>
-              </div>
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/target.svg');"></span>
-                  <span>Pace</span>
-                </span>
-                <strong>Relaxed</strong>
-              </div>
+              <img src="/assets/images/tier-easy.svg" alt="Fresh green banana illustration" class="tier-emblem-img">
             </div>
-
-            <div class="diff-select-btn">Select Easy</div>
           </div>
 
-          <!-- Medium Tier (Default Selected + Popular) -->
+          <!-- Medium Tier (Center-Stepped Card, Default Selected + Popular) -->
           <div class="diff-card selected" data-diff="medium" tabindex="0" role="radio" aria-checked="true">
             <span class="popular-pill">Popular</span>
             <span class="diff-check-badge" aria-hidden="true">
               <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/check.svg');"></span>
             </span>
 
-            <div class="tier-illustration-panel">
-              <img src="/assets/images/tier-medium.svg" alt="Ripe golden banana illustration" class="tier-illustration-img">
-            </div>
-
-            <div class="diff-heading-row">
+            <div class="diff-card-top">
               <div class="diff-title">Medium</div>
               <div class="diff-role">Standard</div>
             </div>
 
-            <div class="diff-specs">
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/clock.svg');"></span>
-                  <span>Time per puzzle</span>
-                </span>
-                <strong>30s</strong>
+            <div class="diff-card-bottom">
+              <div class="diff-bottom-left">
+                <div class="diff-specs">
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Time</span>
+                    <strong>30s</strong>
+                  </div>
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Points</span>
+                    <strong>20 pts</strong>
+                  </div>
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Pace</span>
+                    <strong>Balanced</strong>
+                  </div>
+                </div>
+                <div class="diff-select-btn active">Selected</div>
               </div>
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/star.svg');"></span>
-                  <span>Base points</span>
-                </span>
-                <strong>20 pts</strong>
-              </div>
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/target.svg');"></span>
-                  <span>Pace</span>
-                </span>
-                <strong>Balanced</strong>
-              </div>
+              <img src="/assets/images/tier-medium.svg" alt="Ripe golden banana illustration" class="tier-emblem-img">
             </div>
-
-            <div class="diff-select-btn active">Selected</div>
           </div>
 
-          <!-- Hard Tier (Dark card with glow-line accent) -->
+          <!-- Hard Tier (Top-Right Dark Contrast Card) -->
           <div class="diff-card" data-diff="hard" tabindex="0" role="radio" aria-checked="false">
             <span class="diff-check-badge" aria-hidden="true">
               <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/check.svg');"></span>
             </span>
 
-            <div class="tier-illustration-panel">
-              <img src="/assets/images/tier-hard.svg" alt="Golden banana bunch illustration" class="tier-illustration-img">
-            </div>
-
-            <div class="diff-heading-row">
+            <div class="diff-card-top">
               <div class="diff-title">Hard</div>
               <div class="diff-role">Master</div>
             </div>
 
-            <div class="diff-specs">
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/clock.svg');"></span>
-                  <span>Time per puzzle</span>
-                </span>
-                <strong>15s</strong>
+            <div class="diff-card-bottom">
+              <div class="diff-bottom-left">
+                <div class="diff-specs">
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Time</span>
+                    <strong>15s</strong>
+                  </div>
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Points</span>
+                    <strong>30 pts</strong>
+                  </div>
+                  <div class="diff-spec-col">
+                    <span class="diff-spec-k">Pace</span>
+                    <strong>Fast Rush</strong>
+                  </div>
+                </div>
+                <div class="diff-select-btn">Select Hard</div>
               </div>
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/star.svg');"></span>
-                  <span>Base points</span>
-                </span>
-                <strong>30 pts</strong>
-              </div>
-              <div class="diff-spec-row">
-                <span class="diff-spec-label">
-                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/flame.svg');"></span>
-                  <span>Pace</span>
-                </span>
-                <strong>Fast Rush</strong>
-              </div>
+              <img src="/assets/images/tier-hard.svg" alt="Golden banana bunch illustration" class="tier-emblem-img">
             </div>
-
-            <div class="diff-select-btn">Select Hard</div>
           </div>
         </div>
 
