@@ -1035,20 +1035,20 @@ svg {
 
 .play-setup-inner {
   width: 100%;
-  max-width: 1180px;
+  max-width: var(--container-max);
   margin: 0 auto;
   text-align: center;
 }
 
 .play-setup-header {
-  margin-bottom: 32px;
+  margin-bottom: 24px;
 }
 
 .play-setup-header h1 {
-  font-size: clamp(28px, 4.5vw, 40px);
+  font-size: clamp(28px, 4.5vw, 38px);
   font-weight: 700;
   color: var(--white);
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .play-setup-subtitle {
@@ -1058,54 +1058,47 @@ svg {
   margin: 0 auto;
 }
 
+/* Full-width vertical line-by-line tier rows */
 .difficulty-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: auto auto;
-  gap: 22px;
-  max-width: 1120px;
-  margin: 0 auto 30px;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto 26px;
 }
 
 .diff-card {
   position: relative;
+  width: 100%;
   background-color: var(--white);
   border: 3px solid transparent;
   border-radius: 22px;
-  padding: 24px 24px 22px;
-  min-height: 220px;
+  padding: 18px 28px;
+  min-height: 96px;
   text-align: left;
   cursor: pointer;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
   justify-content: space-between;
-  gap: 22px;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.16);
+  gap: 28px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
 }
 
-/* Staggered asymmetric mosaic positioning (non-serial Swiss card flow) */
 .diff-card[data-diff="easy"] {
-  grid-column: 1 / 2;
-  grid-row: 1;
   background-color: var(--white);
 }
 
 .diff-card[data-diff="medium"] {
-  grid-column: 2 / 3;
-  grid-row: 2;
-  margin-top: -115px;
   background-color: #F4FBF7;
 }
 
 .diff-card[data-diff="hard"] {
-  grid-column: 3 / 4;
-  grid-row: 1;
-  margin-top: 26px;
   background-color: #111816;
   color: var(--white);
-  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.26);
 }
 
 .diff-card:focus-visible {
@@ -1114,11 +1107,11 @@ svg {
 }
 
 .diff-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-2px);
 }
 
 .difficulty-grid:has(.diff-card.selected) .diff-card:not(.selected) {
-  opacity: 0.88;
+  opacity: 0.9;
 }
 
 .difficulty-grid:has(.diff-card.selected) .diff-card:not(.selected):hover {
@@ -1126,69 +1119,69 @@ svg {
 }
 
 .diff-card.selected {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   border-color: var(--green-primary);
-  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.26), 0 0 0 4px rgba(0, 197, 105, 0.3);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.24), 0 0 0 4px rgba(0, 197, 105, 0.3);
   opacity: 1;
 }
 
 .diff-card[data-diff="hard"].selected {
-  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.38), 0 0 0 4px rgba(0, 197, 105, 0.35);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.36), 0 0 0 4px rgba(0, 197, 105, 0.35);
 }
 
-.diff-check-badge {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background-color: var(--green-primary);
-  color: var(--white);
-  display: none;
+.diff-row-identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 240px;
+  flex-shrink: 0;
+}
+
+.diff-row-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background-color: var(--mint-light);
+  display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 2;
+  flex-shrink: 0;
 }
 
-.diff-card.selected .diff-check-badge {
-  display: inline-flex;
+.diff-card[data-diff="medium"] .diff-row-icon {
+  background-color: var(--gold-bg);
 }
 
-.popular-pill {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  padding: 4px 12px;
-  border-radius: var(--radius-full);
-  background-color: var(--gold);
-  color: var(--text-primary);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  z-index: 2;
+.diff-card[data-diff="hard"] .diff-row-icon {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 200, 61, 0.24);
 }
 
-.diff-card[data-diff="medium"].selected .popular-pill {
-  right: 54px;
+.tier-emblem-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
 }
 
-.diff-card-top {
-  padding-right: 40px;
+.diff-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .diff-title {
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.2;
   color: var(--text-primary);
-  margin-bottom: 4px;
 }
 
 .diff-role {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--text-secondary);
+  margin-top: 2px;
 }
 
 .diff-card[data-diff="hard"] .diff-title {
@@ -1199,25 +1192,24 @@ svg {
   color: #A7F3D0;
 }
 
-.diff-card-bottom {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 14px;
-}
-
-.diff-bottom-left {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  flex: 1;
-  min-width: 0;
+.popular-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--gold);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .diff-specs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(3, minmax(110px, 1fr));
+  gap: 24px;
+  flex: 1;
+  max-width: 460px;
 }
 
 .diff-spec-col {
@@ -1227,9 +1219,28 @@ svg {
 }
 
 .diff-spec-k {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-size: 13px;
   font-weight: 500;
   color: var(--text-secondary);
+}
+
+.diff-card[data-diff="easy"] .diff-spec-k .lucide-icon {
+  color: var(--green-hover);
+}
+
+.diff-card[data-diff="medium"] .diff-spec-k .lucide-icon {
+  color: var(--gold-dark);
+}
+
+.diff-card[data-diff="hard"] .diff-spec-k {
+  color: #9FB3AA;
+}
+
+.diff-card[data-diff="hard"] .diff-spec-k .lucide-icon {
+  color: #FF8A3D;
 }
 
 .diff-spec-col strong {
@@ -1239,33 +1250,45 @@ svg {
   white-space: nowrap;
 }
 
-.diff-card[data-diff="hard"] .diff-spec-k {
-  color: #9FB3AA;
-}
-
 .diff-card[data-diff="hard"] .diff-spec-col strong {
   color: var(--white);
 }
 
-.tier-emblem-img {
-  width: 64px;
-  height: 64px;
-  object-fit: contain;
+.diff-row-action {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   flex-shrink: 0;
+}
+
+.diff-check-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--green-primary);
+  color: var(--white);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.diff-card.selected .diff-check-badge {
+  display: inline-flex;
 }
 
 .diff-select-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  align-self: flex-start;
-  min-height: 38px;
-  padding: 6px 16px;
+  min-width: 136px;
+  min-height: 44px;
+  padding: 8px 18px;
   border-radius: var(--radius-full);
   background-color: var(--bg-page);
   border: 1.5px solid var(--border-color);
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
@@ -1900,23 +1923,28 @@ svg {
 /* ==========================================
    RESPONSIVE BREAKPOINTS (MOBILE FIRST / 768px / 360px)
    ========================================== */
-@media (max-width: 960px) {
-  .difficulty-grid {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    max-width: 460px;
-  }
-
-  .diff-card[data-diff="easy"],
-  .diff-card[data-diff="medium"],
-  .diff-card[data-diff="hard"] {
-    grid-column: auto;
-    grid-row: auto;
-    margin-top: 0;
-  }
-
+@media (max-width: 900px) {
   .diff-card {
-    min-height: 0;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px 20px;
+  }
+
+  .diff-row-identity {
+    min-width: 0;
+  }
+
+  .diff-specs {
+    order: 3;
+    flex-basis: 100%;
+    max-width: 100%;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .diff-card[data-diff="hard"] .diff-specs {
+    border-top-color: rgba(255, 255, 255, 0.12);
   }
 }
 
@@ -1974,10 +2002,6 @@ svg {
     justify-content: center;
   }
 
-  .difficulty-grid {
-    grid-template-columns: 1fr;
-  }
-
   .stats-bar {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1992,6 +2016,36 @@ svg {
 
   .card {
     padding: 20px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .diff-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .diff-specs {
+    order: 2;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px 14px;
+  }
+
+  .diff-spec-col strong {
+    font-size: 14px;
+    white-space: normal;
+  }
+
+  .diff-row-action {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .diff-select-btn {
+    flex: 1;
   }
 }
 
