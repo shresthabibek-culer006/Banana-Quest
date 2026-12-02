@@ -19,6 +19,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const isLoggedIn = data.loggedIn;
     const user = data.user;
     const initial = user && user.username ? user.username.trim().charAt(0).toUpperCase() : "P";
+    const isHomeActive = currentPath === "/" || currentPath.includes("index");
 
     navContainer.innerHTML = `
       <nav class="navbar">
@@ -33,6 +34,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
           <ul class="nav-links" id="navLinksList">
             ${isLoggedIn ? `
+              <li>
+                <a href="/index.html" class="nav-link ${isHomeActive ? 'active' : ''}">Home</a>
+              </li>
               <li>
                 <a href="/game.html" class="nav-link ${currentPath.includes('game') ? 'active' : ''}">
                   <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
@@ -65,7 +69,7 @@ document.addEventListener("DOMContentLoaded", async () => {
               </li>
             ` : `
               <li>
-                <a href="/index.html" class="nav-link ${currentPath === '/' || currentPath.includes('index') ? 'active' : ''}">Home</a>
+                <a href="/index.html" class="nav-link ${isHomeActive ? 'active' : ''}">Home</a>
               </li>
               <li>
                 <a href="/leaderboard.html" class="nav-link ${currentPath.includes('leaderboard') ? 'active' : ''}">
@@ -84,6 +88,23 @@ document.addEventListener("DOMContentLoaded", async () => {
         </div>
       </nav>
     `;
+
+    // Update Home hero state using the already-fetched /api/me identity
+    const heroWelcome = document.getElementById("heroWelcome");
+    const heroPlayLabel = document.getElementById("heroPlayLabel");
+    const heroSecondaryLinks = document.getElementById("heroSecondaryLinks");
+    if (isLoggedIn) {
+      if (heroWelcome) {
+        heroWelcome.textContent = user && user.username ? `Welcome back, ${user.username}` : "Welcome back";
+        heroWelcome.style.display = "inline-flex";
+      }
+      if (heroPlayLabel) {
+        heroPlayLabel.textContent = "Play now";
+      }
+      if (heroSecondaryLinks) {
+        heroSecondaryLinks.style.display = "none";
+      }
+    }
 
     // EVENT: Handle user logout click
     const logoutBtn = document.getElementById("logoutBtn");
