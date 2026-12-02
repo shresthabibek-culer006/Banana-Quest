@@ -2,10 +2,10 @@
 node_modules/
 
 # SQLite Database
-data/*.db
-data/*.db-journal
-data/*.db-wal
-data/*.db-shm
+server/database/data/*.db
+server/database/data/*.db-journal
+server/database/data/*.db-wal
+server/database/data/*.db-shm
 
 # Environment & Secrets
 .env

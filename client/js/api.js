@@ -1,5 +1,3 @@
-// Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1.
-
 /**
  * Client API Service
  * Themes: Interoperability (HTTP REST communication with Express proxy) & Virtual Identity (Session cookies)
