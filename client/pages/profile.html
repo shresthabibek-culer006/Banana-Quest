@@ -12,18 +12,8 @@
   <!-- Dynamic Navigation Bar Mount Point -->
   <div id="navbarRoot"></div>
 
-  <main class="main-content band-main">
-    <section class="sunburst-header">
-      <div class="sunburst-content profile-band-inner">
-        <div class="profile-avatar-circle" aria-hidden="true">
-          <span class="lucide-icon icon-lg" style="--icon-url: url('/assets/icons/user.svg');"></span>
-        </div>
-        <h1 id="profileUsername" class="sunburst-title">Player</h1>
-        <p class="sunburst-subtitle">Member since <span id="profileJoinedDate">-</span></p>
-      </div>
-    </section>
-
-    <div class="container overlap-sheet" style="max-width: 920px;">
+  <main class="main-content bg-scene">
+    <div class="container" style="max-width: 920px;">
       <!-- Loading State -->
       <div id="profileLoading" class="card puzzle-spinner" style="padding: 48px 0;">
         <div class="spinner-ring"></div>
@@ -32,7 +22,18 @@
 
       <!-- Profile Container (Hidden while loading) -->
       <div id="profileContent" style="display: none;">
-        <!-- 4-Metric Mint Stat Cards -->
+        <!-- Top Profile Identity Card -->
+        <div class="card profile-hero-card">
+          <div class="profile-avatar-circle" id="profileAvatarInitial" aria-hidden="true">
+            <span class="lucide-icon icon-lg" style="--icon-url: url('/assets/icons/user.svg');"></span>
+          </div>
+          <div class="profile-hero-info">
+            <h1 id="profileUsername">Player</h1>
+            <p class="profile-joined">Member since <span id="profileJoinedDate">-</span></p>
+          </div>
+        </div>
+
+        <!-- 4-Metric Stat Cards -->
         <div class="stats-grid-4">
           <div class="stat-card">
             <div class="stat-card-icon">
@@ -43,7 +44,7 @@
           </div>
 
           <div class="stat-card">
-            <div class="stat-card-icon" style="color: var(--gold-dark);">
+            <div class="stat-card-icon" style="color: var(--gold-dark); background-color: var(--gold-bg);">
               <span class="lucide-icon icon-md" style="--icon-url: url('/assets/icons/trophy.svg');"></span>
             </div>
             <div id="statBestScore" class="stat-card-num">0</div>
@@ -59,7 +60,7 @@
           </div>
 
           <div class="stat-card">
-            <div class="stat-card-icon" style="color: var(--gold-dark);">
+            <div class="stat-card-icon" style="color: var(--gold-dark); background-color: var(--gold-bg);">
               <span class="lucide-icon icon-md" style="--icon-url: url('/assets/icons/star.svg');"></span>
             </div>
             <div id="statTotalSolved" class="stat-card-num">0</div>
@@ -113,12 +114,6 @@
       </div>
     </div>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>University of Bedfordshire &bull; CIS046-3 Software For Enterprise &bull; Made by Bibek Shrestha</p>
-    </div>
-  </footer>
 
   <script src="/js/nav.js"></script>
   <script src="/js/navbar.js"></script>

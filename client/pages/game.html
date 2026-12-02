@@ -12,15 +12,9 @@
   <!-- Dynamic Navigation Bar Mount Point -->
   <div id="navbarRoot"></div>
 
-  <main class="main-content game-page-main">
+  <main class="main-content bg-scene">
     <!-- SCREEN 1: FULL-WIDTH IMMERSIVE DIFFICULTY SELECTION -->
     <section id="setupScreen" class="play-setup-screen">
-      <div class="play-bg-decor" aria-hidden="true">
-        <div class="play-pattern-layer"></div>
-        <div class="play-glow-orb play-glow-orb-1"></div>
-        <div class="play-glow-orb play-glow-orb-2"></div>
-      </div>
-
       <div class="play-setup-inner">
         <div class="play-setup-header">
           <h1>Choose your challenge</h1>
@@ -186,7 +180,7 @@
 
     <div class="container game-container">
       <!-- SCREEN 2: ACTIVE GAMEPLAY BOARD -->
-      <section id="gameScreen" class="card game-active-card" style="display: none;">
+      <section id="gameScreen" class="game-active-card" style="display: none;">
         <!-- HUD: 4 Stat Pills (Score, Streak, Time, Lives) -->
         <div class="stats-bar">
           <div class="stat-item">
@@ -279,13 +273,13 @@
       </section>
 
       <!-- SCREEN 3: GAME OVER / RESULTS -->
-      <section id="gameOverScreen" class="card game-over-card" style="display: none;">
-        <div class="sunburst-header">
-          <div class="sunburst-content">
+      <section id="gameOverScreen" class="game-over-card" style="display: none;">
+        <div class="trophy-glow-stage">
+          <div class="trophy-glow-wrap">
             <img src="/assets/images/trophy.svg" alt="Trophy" class="sunburst-trophy">
-            <h2 class="sunburst-title">Game Over</h2>
-            <p class="sunburst-subtitle">Run summary recorded</p>
           </div>
+          <h2 class="scene-title">Game Over</h2>
+          <p class="scene-subtitle">Run summary recorded</p>
         </div>
 
         <div class="game-over-sheet">
@@ -329,12 +323,6 @@
       </section>
     </div>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>University of Bedfordshire &bull; CIS046-3 Software For Enterprise &bull; Made by Bibek Shrestha</p>
-    </div>
-  </footer>
 
   <script src="/js/nav.js"></script>
   <script src="/js/navbar.js"></script>

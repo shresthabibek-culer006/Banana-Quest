@@ -21,6 +21,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     const initial = user && user.username ? user.username.trim().charAt(0).toUpperCase() : "P";
     const isHomeActive = currentPath === "/" || currentPath.includes("index");
 
+    if (isLoggedIn && user && user.username) {
+      document.body.dataset.currentUser = user.username;
+      const profileAvatar = document.getElementById("profileAvatarInitial");
+      if (profileAvatar) {
+        profileAvatar.textContent = initial;
+      }
+    }
+
     navContainer.innerHTML = `
       <nav class="navbar">
         <div class="container nav-container">

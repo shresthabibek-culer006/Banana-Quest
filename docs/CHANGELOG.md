@@ -2,3 +2,4 @@
 
 - 2026-12-02 v1.2.0: Green UI redesign with flat light green/white theme, Poppins typography, custom SVG logo/trophy assets, local Lucide icons, and responsive mobile navbar.
 - 2026-12-02 v1.2.1: Added Home link to logged-in navbar and personalized logged-in Home hero, redesigned Play tier screen with deep-green banana-pattern backdrop and 3 large tier cards, refined flat SVG logo assets, and replaced remaining UI emojis with Lucide icons.
+- 2026-12-02 v1.2.2: Extracted shared green banana background (.bg-scene) across all pages, removed page footers, enlarged and refined the victory trophy SVG with sunburst halo, and highlighted the active player row in mint on the leaderboard.
