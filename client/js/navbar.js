@@ -72,3 +72,24 @@ document.addEventListener("keydown", (e) => {
     diffCard.click();
   }
 });
+
+// UI-only: Highlight current logged-in player's row on leaderboard table in mint
+document.addEventListener("DOMContentLoaded", () => {
+  const tbody = document.getElementById("leaderboardBody");
+  if (!tbody) return;
+
+  function markCurrentUserRow() {
+    const current = document.body.dataset.currentUser;
+    if (!current) return;
+    tbody.querySelectorAll("tr").forEach((row) => {
+      const playerCell = row.children[1];
+      if (playerCell && playerCell.textContent.trim() === current) {
+        row.classList.add("current-user-row");
+      }
+    });
+  }
+
+  const observer = new MutationObserver(markCurrentUserRow);
+  observer.observe(tbody, { childList: true });
+  markCurrentUserRow();
+});
