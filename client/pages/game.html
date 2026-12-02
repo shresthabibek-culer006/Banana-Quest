@@ -1,202 +1,192 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Play Banana Quest — Mission Lobby</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <!-- Ambient Animated Glow Blobs (Pure CSS) -->
-  <div class="bg-decorations">
-    <div class="bg-blob bg-blob-1"></div>
-    <div class="bg-blob bg-blob-2"></div>
-    <div class="bg-blob bg-blob-3"></div>
-  </div>
-
   <!-- Dynamic Navigation Bar Mount Point -->
   <div id="navbarRoot"></div>
 
   <main class="main-content">
     <div class="container game-container">
-      
-      <!-- SCREEN 1: EYE-CATCHY DIFFICULTY SELECTION & LOBBY -->
-      <section id="setupScreen" class="card" style="text-align: center; margin: 0 auto;">
-        
-        <!-- Custom Vector SVG Banana Mascot -->
-        <svg class="banana-hero-svg" style="width: 110px; height: 110px; margin-bottom: 0.5rem;" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="80" cy="80" r="70" fill="url(#lobbyGlow)" opacity="0.6"/>
-          <!-- Sparkles -->
-          <path d="M40 30L44 38L52 42L44 46L40 54L36 46L28 42L36 38Z" fill="#FFF176" opacity="0.9"/>
-          <path d="M125 45L128 50L134 53L128 56L125 61L122 56L116 53L122 50Z" fill="#FFD54F" opacity="0.8"/>
-          <!-- Banana Body -->
-          <path d="M42 118C52 128 85 132 115 106C132 91 138 68 135 48C134 42 128 40 124 44C118 50 102 62 82 72C60 82 46 98 42 118Z" fill="url(#lobbyBananaMain)" stroke="#D48800" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M48 114C56 122 84 124 108 102C122 90 127 72 126 56C112 68 96 78 76 86C58 94 50 104 48 114Z" fill="url(#lobbyBananaShine)"/>
-          <path d="M135 48L144 38C145 37 144 34 142 34C138 34 133 36 129 40L124 44" fill="#689F38" stroke="#33691E" stroke-width="2.5" stroke-linecap="round"/>
-          <!-- Sunglasses -->
-          <rect x="85" y="55" width="22" height="15" rx="5" fill="#14141A" stroke="#FFE082" stroke-width="2" transform="rotate(-18 85 55)"/>
-          <rect x="106" y="48" width="22" height="15" rx="5" fill="#14141A" stroke="#FFE082" stroke-width="2" transform="rotate(-18 106 48)"/>
-          <line x1="102" y1="52" x2="108" y2="50" stroke="#FFE082" stroke-width="2.5" stroke-linecap="round"/>
-          <line x1="88" y1="54" x2="94" y2="64" stroke="rgba(255,255,255,0.7)" stroke-width="1.8" stroke-linecap="round"/>
-          <line x1="109" y1="47" x2="115" y2="57" stroke="rgba(255,255,255,0.7)" stroke-width="1.8" stroke-linecap="round"/>
-          <defs>
-            <radialGradient id="lobbyGlow" cx="0.5" cy="0.5" r="0.5">
-              <stop offset="0%" stop-color="#FFD54F" stop-opacity="0.65"/>
-              <stop offset="100%" stop-color="#FF9800" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="lobbyBananaMain" x1="42" y1="120" x2="135" y2="45" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FF9800"/>
-              <stop offset="35%" stop-color="#FFC107"/>
-              <stop offset="70%" stop-color="#FFEB3B"/>
-              <stop offset="100%" stop-color="#FFF59D"/>
-            </linearGradient>
-            <linearGradient id="lobbyBananaShine" x1="50" y1="110" x2="125" y2="60" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFF9C4" stop-opacity="0.75"/>
-              <stop offset="100%" stop-color="#FFD54F" stop-opacity="0.1"/>
-            </linearGradient>
-          </defs>
-        </svg>
 
-        <h2 style="font-size: 2.3rem; margin-bottom: 0.4rem;">Select Mission Tier</h2>
-        <p class="auth-subtitle" style="margin-bottom: 1.5rem; max-width: 580px; margin-left: auto; margin-right: auto;">
-          Choose your challenge level. Higher difficulty grants more points per correct answer!
-        </p>
+      <!-- SCREEN 1: DIFFICULTY SELECTION LOBBY -->
+      <section id="setupScreen" class="card">
+        <div class="setup-header">
+          <img src="/assets/images/logo-icon.svg" alt="Banana Quest" class="auth-logo-icon">
+          <h1>Choose Difficulty</h1>
+          <p class="auth-subtitle">Select your speed and reward tier to begin.</p>
+        </div>
 
-        <!-- 3 DISTINCT EYE-CATCHY ARCADE MISSION TIER CARDS -->
+        <!-- 3 DIFFICULTY TIER CARDS -->
         <div class="difficulty-grid">
-          <!-- Easy Tier (Emerald Jungle) -->
+          <!-- Easy Tier -->
           <div class="diff-card" data-diff="easy">
-            <span class="diff-tier-tag" style="background: rgba(0, 230, 118, 0.15); color: #00E676; border: 1px solid rgba(0, 230, 118, 0.3);">
-              🌴 Apprentice Tier
+            <span class="diff-check-badge" aria-hidden="true">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/check.svg');"></span>
             </span>
-            <div class="diff-mascot-wrapper">
-              <span class="diff-badge-icon">🐵</span>
+            <div>
+              <div class="diff-icon-wrap">
+                <span class="lucide-icon icon-lg" style="--icon-url: url('/assets/icons/target.svg');"></span>
+              </div>
+              <div class="diff-title">Easy</div>
+              <div class="diff-role">Apprentice</div>
             </div>
-            <div class="diff-title" style="color: #00E676;">Easy</div>
-            <div class="diff-role">Apprentice Monkey</div>
             <div class="diff-specs">
               <div class="diff-spec-row">
-                <span>⏱ Speed Limit</span>
+                <span>Time limit</span>
                 <strong>45s / puzzle</strong>
               </div>
               <div class="diff-spec-row">
-                <span>⭐ Base Reward</span>
-                <strong style="color: #00E676;">10 pts + streak</strong>
+                <span>Base reward</span>
+                <strong>10 pts + streak</strong>
               </div>
               <div class="diff-spec-row">
-                <span>🎯 Pace</span>
-                <strong style="color: #A5D6A7;">Relaxed</strong>
+                <span>Pace</span>
+                <strong>Relaxed</strong>
               </div>
             </div>
             <div class="diff-select-btn">Select Easy</div>
           </div>
 
-          <!-- Medium Tier (Cyber Banana Gold - Most Popular) -->
+          <!-- Medium Tier -->
           <div class="diff-card selected" data-diff="medium">
-            <div class="popular-ribbon">★ POPULAR ★</div>
-            <span class="diff-tier-tag" style="background: rgba(255, 214, 0, 0.15); color: #FFD600; border: 1px solid rgba(255, 214, 0, 0.35);">
-              ⚡ Standard Arcade
+            <span class="diff-check-badge" aria-hidden="true">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/check.svg');"></span>
             </span>
-            <div class="diff-mascot-wrapper">
-              <span class="diff-badge-icon">🍌</span>
+            <div>
+              <div class="diff-icon-wrap">
+                <span class="lucide-icon icon-lg" style="--icon-url: url('/assets/icons/gamepad.svg');"></span>
+              </div>
+              <div class="diff-title">Medium</div>
+              <div class="diff-role">Standard</div>
             </div>
-            <div class="diff-title" style="color: #FFD600;">Medium</div>
-            <div class="diff-role">Banana Ranger</div>
             <div class="diff-specs">
               <div class="diff-spec-row">
-                <span>⏱ Speed Limit</span>
+                <span>Time limit</span>
                 <strong>30s / puzzle</strong>
               </div>
               <div class="diff-spec-row">
-                <span>⭐ Base Reward</span>
-                <strong style="color: #FFD600;">20 pts + streak</strong>
+                <span>Base reward</span>
+                <strong>20 pts + streak</strong>
               </div>
               <div class="diff-spec-row">
-                <span>🎯 Pace</span>
-                <strong style="color: #FFE082;">Competitive</strong>
+                <span>Pace</span>
+                <strong>Balanced</strong>
               </div>
             </div>
-            <div class="diff-select-btn active">✓ Selected</div>
+            <div class="diff-select-btn active">Selected</div>
           </div>
 
-          <!-- Hard Tier (Fiery Crimson Inferno) -->
+          <!-- Hard Tier -->
           <div class="diff-card" data-diff="hard">
-            <span class="diff-tier-tag" style="background: rgba(255, 23, 68, 0.15); color: #FF5252; border: 1px solid rgba(255, 23, 68, 0.35);">
-              🔥 Survival Rush
+            <span class="diff-check-badge" aria-hidden="true">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/check.svg');"></span>
             </span>
-            <div class="diff-mascot-wrapper">
-              <span class="diff-badge-icon">🦍</span>
+            <div>
+              <div class="diff-icon-wrap">
+                <span class="lucide-icon icon-lg" style="--icon-url: url('/assets/icons/flame.svg');"></span>
+              </div>
+              <div class="diff-title">Hard</div>
+              <div class="diff-role">Master</div>
             </div>
-            <div class="diff-title" style="color: #FF1744;">Hardcore</div>
-            <div class="diff-role">Silverback Master</div>
             <div class="diff-specs">
               <div class="diff-spec-row">
-                <span>⏱ Speed Limit</span>
+                <span>Time limit</span>
                 <strong>15s / puzzle</strong>
               </div>
               <div class="diff-spec-row">
-                <span>⭐ Base Reward</span>
-                <strong style="color: #FF5252;">30 pts + streak</strong>
+                <span>Base reward</span>
+                <strong>30 pts + streak</strong>
               </div>
               <div class="diff-spec-row">
-                <span>🎯 Pace</span>
-                <strong style="color: #FF8A80;">Extreme Rush</strong>
+                <span>Pace</span>
+                <strong>Fast Rush</strong>
               </div>
             </div>
-            <div class="diff-select-btn">Select Hardcore</div>
+            <div class="diff-select-btn">Select Hard</div>
           </div>
         </div>
 
-        <!-- Rules & Safeguards Overview Bar -->
+        <!-- Rules Overview Pills -->
         <div class="rules-bar">
           <div class="rule-pill">
-            <span style="font-size: 1.2rem;">🍌</span>
-            <span><strong>3 Lives:</strong> Mistakes or timeouts forfeit 1 life</span>
+            <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/heart.svg');"></span>
+            <span><strong>3 Lives</strong> per run</span>
           </div>
           <div class="rule-pill">
-            <span style="font-size: 1.2rem;">⚡</span>
-            <span><strong>Streak Bonus:</strong> +5 bonus pts per consecutive solve</span>
+            <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/flame.svg');"></span>
+            <span><strong>+5 pts</strong> streak bonus</span>
           </div>
           <div class="rule-pill">
-            <span style="font-size: 1.2rem;">🛡️</span>
-            <span><strong>Anti-Cheat:</strong> Server-verified session timer</span>
+            <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/clock.svg');"></span>
+            <span><strong>Server-verified</strong> timer</span>
           </div>
         </div>
 
         <!-- Start Game Button -->
         <!-- EVENT: Click triggers start of round in js/game.js -->
-        <div style="margin-top: 1.8rem;">
+        <div style="text-align: center;">
           <button id="startGameBtn" class="btn btn-arcade">
-            START QUEST 🍌
+            Start Quest
           </button>
         </div>
       </section>
 
       <!-- SCREEN 2: ACTIVE GAMEPLAY BOARD -->
       <section id="gameScreen" class="card" style="display: none;">
-        <!-- HUD: Scores, Streak, Timer, Lives -->
+        <!-- HUD: 4 Stat Pills (Score, Streak, Time, Lives) -->
         <div class="stats-bar">
           <div class="stat-item">
-            <span class="stat-label">Score</span>
+            <span class="stat-label is-gold">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/star.svg');"></span>
+              <span>Score</span>
+            </span>
             <span id="scoreVal" class="stat-val highlight">0</span>
           </div>
 
           <div class="stat-item">
-            <span class="stat-label">Streak Multiplier</span>
+            <span class="stat-label is-gold">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/flame.svg');"></span>
+              <span>Streak</span>
+            </span>
             <span id="streakVal" class="stat-val streak">0x</span>
           </div>
 
           <div class="stat-item">
-            <span class="stat-label">Time Remaining</span>
+            <span class="stat-label">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/clock.svg');"></span>
+              <span>Time</span>
+            </span>
             <span id="timerVal" class="stat-val">30s</span>
           </div>
 
           <div class="stat-item">
-            <span class="stat-label">Lives Remaining</span>
+            <span class="stat-label">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/heart.svg');"></span>
+              <span>Lives</span>
+            </span>
             <div id="livesContainer" class="lives-container">
-              <span class="life-item" id="life1">🍌</span>
-              <span class="life-item" id="life2">🍌</span>
-              <span class="life-item" id="life3">🍌</span>
+              <span class="life-item" id="life1" aria-label="Life 1">
+                <svg class="heart-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </span>
+              <span class="life-item" id="life2" aria-label="Life 2">
+                <svg class="heart-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </span>
+              <span class="life-item" id="life3" aria-label="Life 3">
+                <svg class="heart-svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </span>
             </div>
           </div>
         </div>
@@ -206,65 +196,88 @@
           <div id="timerBar" class="timer-bar"></div>
         </div>
 
-        <!-- Puzzle Display Stage -->
+        <!-- White Framed Puzzle Stage -->
         <div class="puzzle-stage">
           <div id="puzzleSpinner" class="puzzle-spinner">
-            <span class="spinner-icon">🍌</span>
-            <span>Fetching puzzle from Banana API...</span>
+            <div class="spinner-ring"></div>
+            <span>Loading puzzle...</span>
           </div>
           <img id="puzzleImg" class="puzzle-img" alt="Banana Math Puzzle" style="display:none;" />
         </div>
 
         <!-- Status & Feedback Messages -->
-        <div id="statusMsg" class="game-status-msg info">Solve the equation and enter the missing number!</div>
+        <div id="statusMsg" class="game-status-msg info">Solve the equation and enter the missing number.</div>
 
         <!-- Answer Submission Form -->
         <!-- EVENT: Enter key and submit button submit answer to server -->
         <form id="answerForm" class="answer-form">
-          <input 
-            type="number" 
-            id="answerInput" 
-            class="form-input answer-input" 
-            placeholder="?" 
-            autocomplete="off" 
-            required 
+          <input
+            type="number"
+            id="answerInput"
+            class="form-input answer-input"
+            placeholder="?"
+            autocomplete="off"
+            required
           />
-          <button type="submit" id="submitAnswerBtn" class="btn btn-primary" style="font-size: 1.1rem; padding: 0.85rem 1.8rem;">
+          <button type="submit" id="submitAnswerBtn" class="btn btn-primary">
             Submit
           </button>
         </form>
 
-        <div style="text-align: center; margin-top: 1rem;">
-          <button id="endGameBtn" class="btn btn-secondary" style="font-size: 0.85rem; padding: 0.45rem 1.2rem;">
-            End Game Early
+        <div class="end-early-wrap">
+          <button type="button" id="endGameBtn" class="btn btn-text">
+            End game early
           </button>
         </div>
       </section>
 
       <!-- SCREEN 3: GAME OVER / RESULTS -->
-      <section id="gameOverScreen" class="game-over-box" style="display: none;">
-        <div style="font-size: 3.8rem; margin-bottom: 0.4rem;">🏁</div>
-        <h2 class="game-over-title">Mission Concluded</h2>
-        <p id="gameOverReason" style="color: var(--text-muted); font-size: 1.05rem;">You fought bravely!</p>
-
-        <div class="game-over-stats">
-          <div class="stat-item">
-            <span class="stat-label">Final Score</span>
-            <span id="finalScoreVal" class="stat-val highlight">0</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-label">Solved</span>
-            <span id="finalSolvedVal" class="stat-val">0</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-label">Difficulty</span>
-            <span id="finalDiffVal" class="stat-val" style="text-transform: capitalize;">Medium</span>
+      <section id="gameOverScreen" class="card game-over-card" style="display: none;">
+        <div class="sunburst-header">
+          <div class="sunburst-content">
+            <img src="/assets/images/trophy.svg" alt="Trophy" class="sunburst-trophy">
+            <h2 class="sunburst-title">Game Over</h2>
+            <p class="sunburst-subtitle">Run summary recorded</p>
           </div>
         </div>
 
-        <div style="display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap;">
-          <button id="playAgainBtn" class="btn btn-primary" style="font-size: 1.05rem;">Play Again 🍌</button>
-          <a href="/leaderboard.html" class="btn btn-secondary" style="font-size: 1.05rem;">Leaderboard 🏆</a>
+        <div class="game-over-sheet">
+          <p id="gameOverReason" style="color: var(--text-secondary); font-size: 15px; margin-bottom: 12px;">You fought bravely!</p>
+
+          <div class="game-over-stats">
+            <div class="mint-stat-box">
+              <span class="stat-label is-gold">
+                <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/star.svg');"></span>
+                <span>Total Score</span>
+              </span>
+              <div id="finalScoreVal" class="final-score-hero" style="margin-top: 4px;">0</div>
+            </div>
+            <div class="mint-stat-box">
+              <span class="stat-label">
+                <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/check.svg');"></span>
+                <span>Correct Answers</span>
+              </span>
+              <div id="finalSolvedVal" class="stat-val" style="margin-top: 10px; font-size: 28px;">0</div>
+            </div>
+            <div class="mint-stat-box">
+              <span class="stat-label">
+                <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/target.svg');"></span>
+                <span>Difficulty</span>
+              </span>
+              <div id="finalDiffVal" class="stat-val" style="margin-top: 10px; font-size: 24px; text-transform: capitalize;">Medium</div>
+            </div>
+          </div>
+
+          <div class="game-over-actions">
+            <button id="playAgainBtn" class="btn btn-primary">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
+              <span>Play Again</span>
+            </button>
+            <a href="/leaderboard.html" class="btn btn-secondary">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/trophy.svg');"></span>
+              <span>Leaderboard</span>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -278,6 +291,7 @@
   </footer>
 
   <script src="/js/nav.js"></script>
+  <script src="/js/navbar.js"></script>
   <script src="/js/api.js"></script>
   <script src="/js/game.js"></script>
 </body>

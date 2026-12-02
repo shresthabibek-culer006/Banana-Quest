@@ -1,65 +1,67 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Player Profile — Banana Quest</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <!-- Ambient Animated Glow Blobs (Pure CSS) -->
-  <div class="bg-decorations">
-    <div class="bg-blob bg-blob-1"></div>
-    <div class="bg-blob bg-blob-2"></div>
-    <div class="bg-blob bg-blob-3"></div>
-  </div>
-
   <!-- Dynamic Navigation Bar Mount Point -->
   <div id="navbarRoot"></div>
 
-  <main class="main-content">
-    <div class="container" style="max-width: 900px;">
-      
+  <main class="main-content band-main">
+    <section class="sunburst-header">
+      <div class="sunburst-content profile-band-inner">
+        <div class="profile-avatar-circle" aria-hidden="true">
+          <span class="lucide-icon icon-lg" style="--icon-url: url('/assets/icons/user.svg');"></span>
+        </div>
+        <h1 id="profileUsername" class="sunburst-title">Player</h1>
+        <p class="sunburst-subtitle">Member since <span id="profileJoinedDate">-</span></p>
+      </div>
+    </section>
+
+    <div class="container overlap-sheet" style="max-width: 920px;">
       <!-- Loading State -->
-      <div id="profileLoading" class="puzzle-spinner" style="padding: 4rem 0;">
-        <span class="spinner-icon">🍌</span>
+      <div id="profileLoading" class="card puzzle-spinner" style="padding: 48px 0;">
+        <div class="spinner-ring"></div>
         <span>Loading player profile...</span>
       </div>
 
       <!-- Profile Container (Hidden while loading) -->
       <div id="profileContent" style="display: none;">
-        
-        <!-- Player Identity Overview Card -->
-        <div class="profile-header-card">
-          <div class="profile-avatar">👤</div>
-          <div class="profile-info">
-            <h2 id="profileUsername">Player</h2>
-            <p class="profile-joined">Member since <span id="profileJoinedDate">-</span></p>
-          </div>
-        </div>
-
-        <!-- 4-Metric Statistics Cards -->
+        <!-- 4-Metric Mint Stat Cards -->
         <div class="stats-grid-4">
           <div class="stat-card">
-            <div class="stat-card-icon">🎮</div>
+            <div class="stat-card-icon">
+              <span class="lucide-icon icon-md" style="--icon-url: url('/assets/icons/gamepad.svg');"></span>
+            </div>
             <div id="statGamesPlayed" class="stat-card-num">0</div>
             <div class="stat-card-label">Games Played</div>
           </div>
 
           <div class="stat-card">
-            <div class="stat-card-icon">🏆</div>
+            <div class="stat-card-icon" style="color: var(--gold-dark);">
+              <span class="lucide-icon icon-md" style="--icon-url: url('/assets/icons/trophy.svg');"></span>
+            </div>
             <div id="statBestScore" class="stat-card-num">0</div>
             <div class="stat-card-label">Best Score</div>
           </div>
 
           <div class="stat-card">
-            <div class="stat-card-icon">📊</div>
+            <div class="stat-card-icon">
+              <span class="lucide-icon icon-md" style="--icon-url: url('/assets/icons/target.svg');"></span>
+            </div>
             <div id="statAvgScore" class="stat-card-num">0</div>
             <div class="stat-card-label">Average Score</div>
           </div>
 
           <div class="stat-card">
-            <div class="stat-card-icon">🍌</div>
+            <div class="stat-card-icon" style="color: var(--gold-dark);">
+              <span class="lucide-icon icon-md" style="--icon-url: url('/assets/icons/star.svg');"></span>
+            </div>
             <div id="statTotalSolved" class="stat-card-num">0</div>
             <div class="stat-card-label">Total Solved</div>
           </div>
@@ -67,9 +69,9 @@
 
         <!-- Recent Games History Card -->
         <div class="card">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.2rem; flex-wrap: wrap; gap: 0.8rem;">
-            <h3>Recent Games History</h3>
-            <span style="font-size: 0.85rem; color: var(--text-muted);">Last 5 completed games</span>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 8px;">
+            <h2 style="font-size: 20px;">Recent Games</h2>
+            <span style="font-size: 13px; color: var(--text-secondary);">Last 5 completed runs</span>
           </div>
 
           <!-- Table Container -->
@@ -92,19 +94,23 @@
 
           <!-- Empty State (No games played yet) -->
           <div id="recentGamesEmpty" class="empty-state" style="display: none;">
-            <div class="empty-state-icon">🍌</div>
+            <img src="/assets/images/empty-state.svg" alt="" class="empty-state-img">
             <h3>No Games Recorded Yet</h3>
-            <p>You haven't played any Banana Quest games yet. Jump in to test your skills!</p>
-            <a href="/game.html" class="btn btn-primary">Start First Game</a>
+            <p>Jump into your first puzzle run to start building your stats.</p>
+            <a href="/game.html" class="btn btn-primary">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
+              <span>Play First Game</span>
+            </a>
           </div>
 
-          <div style="text-align: center; margin-top: 1.5rem;">
-            <a href="/game.html" class="btn btn-primary">Play Another Round 🍌</a>
+          <div style="text-align: center; margin-top: 24px;">
+            <a href="/game.html" class="btn btn-primary">
+              <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
+              <span>Play Again</span>
+            </a>
           </div>
         </div>
-
       </div>
-
     </div>
   </main>
 
@@ -115,6 +121,7 @@
   </footer>
 
   <script src="/js/nav.js"></script>
+  <script src="/js/navbar.js"></script>
   <script src="/js/profile.js"></script>
 </body>
 </html>
