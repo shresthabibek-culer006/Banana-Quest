@@ -333,7 +333,7 @@ svg {
   position: relative;
   flex: 1;
   width: 100%;
-  min-height: calc(100vh - 128px);
+  min-height: calc(100vh - 69px);
   overflow-x: hidden;
   background: linear-gradient(155deg, #0B3D2E 0%, #0E583D 52%, #00A055 100%);
   isolation: isolate;
@@ -867,10 +867,10 @@ svg {
 
 .hero-trophy-badge {
   position: absolute;
-  right: -4px;
-  bottom: 4px;
-  width: 48px;
-  height: 48px;
+  right: -6px;
+  bottom: 2px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   background: var(--white);
   border: 2px solid var(--border-color);
@@ -879,6 +879,11 @@ svg {
   align-items: center;
   justify-content: center;
   padding: 6px;
+}
+
+.hero-trophy-badge img {
+  width: 40px;
+  height: 40px;
 }
 
 .hero-welcome {
@@ -951,14 +956,14 @@ svg {
 .trophy-glow-stage {
   position: relative;
   text-align: center;
-  padding: 12px 16px 24px;
+  padding: 16px 16px 26px;
 }
 
 .trophy-glow-wrap {
   position: relative;
-  width: 120px;
-  height: 120px;
-  margin: 0 auto 10px;
+  width: 156px;
+  height: 156px;
+  margin: 0 auto 12px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -967,19 +972,33 @@ svg {
 .trophy-glow-wrap::before {
   content: "";
   position: absolute;
-  width: 340px;
-  height: 340px;
+  width: 380px;
+  height: 380px;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   border-radius: 50%;
   background: repeating-conic-gradient(
     from 0deg,
-    rgba(255, 255, 255, 0.22) 0deg 12deg,
-    rgba(230, 248, 239, 0.06) 12deg 24deg
+    rgba(255, 255, 255, 0.2) 0deg 12deg,
+    rgba(230, 248, 239, 0.05) 12deg 24deg
   );
-  mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 42%, transparent 70%);
-  -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 42%, transparent 70%);
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 45%, transparent 72%);
+  -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 45%, transparent 72%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.trophy-glow-wrap::after {
+  content: "";
+  position: absolute;
+  width: 152px;
+  height: 152px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(11, 61, 46, 0.78) 0%, rgba(11, 61, 46, 0.42) 60%, transparent 100%);
   pointer-events: none;
   z-index: 0;
 }
@@ -987,8 +1006,8 @@ svg {
 .sunburst-trophy {
   position: relative;
   z-index: 1;
-  width: 96px;
-  height: 96px;
+  width: 132px;
+  height: 132px;
   margin: 0 auto;
   animation: trophyPop 0.3s ease-out;
 }
