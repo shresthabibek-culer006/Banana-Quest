@@ -66,7 +66,7 @@ All third-party dependencies are documented in [`docs/REFERENCES.md`](docs/REFER
 | **Authentication** | `bcryptjs` | Salted password hashing (10 salt rounds) |
 | **Session Store** | `express-session` | Stateful virtual identity and HTTP-only cookie management |
 | **External API** | Banana API (Marc Conrad) | Dynamic math visual puzzles |
-| **Styling & Fonts** | CSS3 + Google Fonts + Lucide | `Poppins` typography, local Lucide SVG icons, custom SVG illustrations, and unified green `.bg-scene` theme |
+| **Styling & Fonts** | CSS3 + Google Fonts + Lucide | `Poppins` typography, local Lucide SVG icons, custom SVG illustrations, slim `#F0FBF5` navbar/footer, and a `100dvh` one-screen desktop layout on `.bg-scene` |
 
 ---
 
