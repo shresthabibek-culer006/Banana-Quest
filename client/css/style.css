@@ -1061,27 +1061,51 @@ svg {
 .difficulty-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-rows: auto auto;
+  gap: 22px;
   max-width: 1120px;
-  margin: 0 auto 28px;
-  align-items: stretch;
+  margin: 0 auto 30px;
+  align-items: start;
 }
 
 .diff-card {
   position: relative;
   background-color: var(--white);
   border: 3px solid transparent;
-  border-radius: 30px;
-  padding: 20px 22px 22px;
-  min-height: 420px;
+  border-radius: 22px;
+  padding: 24px 24px 22px;
+  min-height: 220px;
   text-align: left;
   cursor: pointer;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 16px;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+  gap: 22px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.16);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+/* Staggered asymmetric mosaic positioning (non-serial Swiss card flow) */
+.diff-card[data-diff="easy"] {
+  grid-column: 1 / 2;
+  grid-row: 1;
+  background-color: var(--white);
+}
+
+.diff-card[data-diff="medium"] {
+  grid-column: 2 / 3;
+  grid-row: 2;
+  margin-top: -115px;
+  background-color: #F4FBF7;
+}
+
+.diff-card[data-diff="hard"] {
+  grid-column: 3 / 4;
+  grid-row: 1;
+  margin-top: 26px;
+  background-color: #111816;
+  color: var(--white);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28);
 }
 
 .diff-card:focus-visible {
@@ -1094,7 +1118,7 @@ svg {
 }
 
 .difficulty-grid:has(.diff-card.selected) .diff-card:not(.selected) {
-  opacity: 0.86;
+  opacity: 0.88;
 }
 
 .difficulty-grid:has(.diff-card.selected) .diff-card:not(.selected):hover {
@@ -1102,18 +1126,22 @@ svg {
 }
 
 .diff-card.selected {
-  transform: translateY(-8px);
+  transform: translateY(-6px);
   border-color: var(--green-primary);
-  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.28), 0 0 0 4px rgba(0, 197, 105, 0.28);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.26), 0 0 0 4px rgba(0, 197, 105, 0.3);
   opacity: 1;
+}
+
+.diff-card[data-diff="hard"].selected {
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.38), 0 0 0 4px rgba(0, 197, 105, 0.35);
 }
 
 .diff-check-badge {
   position: absolute;
-  top: 16px;
-  right: 16px;
-  width: 32px;
-  height: 32px;
+  top: 18px;
+  right: 18px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
   background-color: var(--green-primary);
   color: var(--white);
@@ -1129,8 +1157,8 @@ svg {
 
 .popular-pill {
   position: absolute;
-  top: 16px;
-  left: 16px;
+  top: 18px;
+  right: 18px;
   padding: 4px 12px;
   border-radius: var(--radius-full);
   background-color: var(--gold);
@@ -1141,70 +1169,26 @@ svg {
   z-index: 2;
 }
 
-.tier-illustration-panel {
-  width: 100%;
-  height: 154px;
-  border-radius: 22px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 14px;
+.diff-card[data-diff="medium"].selected .popular-pill {
+  right: 54px;
 }
 
-.diff-card[data-diff="easy"] .tier-illustration-panel {
-  background-color: var(--mint-light);
-}
-
-.diff-card[data-diff="medium"] .tier-illustration-panel {
-  background-color: var(--gold-bg);
-}
-
-.diff-card[data-diff="hard"] {
-  background-color: #111816;
-  color: var(--white);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28), inset 0 3px 0 0 var(--gold);
-}
-
-.diff-card[data-diff="hard"].selected {
-  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.36), 0 0 0 4px rgba(0, 197, 105, 0.32), inset 0 3px 0 0 var(--green-primary);
-}
-
-.diff-card[data-diff="hard"] .tier-illustration-panel {
-  background-color: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 200, 61, 0.22);
-}
-
-.tier-illustration-img {
-  width: 108px;
-  height: 108px;
-  object-fit: contain;
-}
-
-.diff-heading-row {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px;
+.diff-card-top {
+  padding-right: 40px;
 }
 
 .diff-title {
-  font-size: 24px;
+  font-size: 26px;
   font-weight: 700;
+  line-height: 1.15;
   color: var(--text-primary);
+  margin-bottom: 4px;
 }
 
 .diff-role {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
-  padding: 3px 10px;
-  border-radius: var(--radius-full);
-  background-color: var(--mint-light);
-  color: var(--green-deep);
-}
-
-.diff-card[data-diff="medium"] .diff-role {
-  background-color: var(--gold-bg);
-  color: #8A5800;
+  color: var(--text-secondary);
 }
 
 .diff-card[data-diff="hard"] .diff-title {
@@ -1212,75 +1196,83 @@ svg {
 }
 
 .diff-card[data-diff="hard"] .diff-role {
-  background-color: rgba(255, 122, 47, 0.18);
-  color: var(--gold);
+  color: #A7F3D0;
+}
+
+.diff-card-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.diff-bottom-left {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
 }
 
 .diff-specs {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
 }
 
-.diff-spec-row {
+.diff-spec-col {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.diff-spec-k {
+  font-size: 13px;
+  font-weight: 500;
   color: var(--text-secondary);
 }
 
-.diff-spec-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.diff-card[data-diff="easy"] .diff-spec-label .lucide-icon {
-  color: var(--green-hover);
-}
-
-.diff-card[data-diff="medium"] .diff-spec-label .lucide-icon {
-  color: var(--gold-dark);
-}
-
-.diff-card[data-diff="hard"] .diff-spec-label {
-  color: #B9C7C1;
-}
-
-.diff-card[data-diff="hard"] .diff-spec-label .lucide-icon {
-  color: #FF8A3D;
-}
-
-.diff-spec-row strong {
+.diff-spec-col strong {
+  font-size: 15px;
+  font-weight: 700;
   color: var(--text-primary);
-  font-weight: 600;
+  white-space: nowrap;
 }
 
-.diff-card[data-diff="hard"] .diff-spec-row strong {
+.diff-card[data-diff="hard"] .diff-spec-k {
+  color: #9FB3AA;
+}
+
+.diff-card[data-diff="hard"] .diff-spec-col strong {
   color: var(--white);
+}
+
+.tier-emblem-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .diff-select-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  min-height: 44px;
-  padding: 8px 16px;
+  align-self: flex-start;
+  min-height: 38px;
+  padding: 6px 16px;
   border-radius: var(--radius-full);
   background-color: var(--bg-page);
   border: 1.5px solid var(--border-color);
   color: var(--text-primary);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .diff-card[data-diff="hard"] .diff-select-btn {
-  background-color: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.18);
+  background-color: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.2);
   color: var(--white);
 }
 
@@ -1911,7 +1903,16 @@ svg {
 @media (max-width: 960px) {
   .difficulty-grid {
     grid-template-columns: 1fr;
+    grid-template-rows: auto;
     max-width: 460px;
+  }
+
+  .diff-card[data-diff="easy"],
+  .diff-card[data-diff="medium"],
+  .diff-card[data-diff="hard"] {
+    grid-column: auto;
+    grid-row: auto;
+    margin-top: 0;
   }
 
   .diff-card {
