@@ -1,0 +1,13 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- Ripe golden banana -->
+  <path d="M22 80C28 98 58 107 84 89C102 76 108 48 99 26C95 22 88 24 86 30C82 48 68 62 47 70C35 74 25 75 22 80Z" fill="#FFC83D"/>
+  <path d="M26 86C39 102 65 104 85 89C100 77 105 56 101 36C95 56 82 70 62 79C48 85 34 86 26 86Z" fill="#F5A623"/>
+  <!-- Highlight stripe -->
+  <path d="M43 74C61 68 77 57 86 41" stroke="#FFF6CC" stroke-width="5" stroke-linecap="round"/>
+  <!-- Stem & tip -->
+  <path d="M99 26L104 16C105 14 103 12 101 13L92 17C90 18 90 21 92 23L99 26Z" fill="#7A5230"/>
+  <path d="M22 80C19.5 82 19 85.5 21.2 87.5C23.5 89.5 26.8 89 28.2 86.5C25.5 84.8 23.6 82.6 22 80Z" fill="#4E342E"/>
+  <!-- Gold star -->
+  <path d="M37 24L40.4 31.2L48.3 32.3L42.6 37.8L44 45.6L37 41.9L30 45.6L31.4 37.8L25.7 32.3L33.6 31.2L37 24Z" fill="#FFC83D" stroke="#F5A623" stroke-width="1.5"/>
+</svg>
