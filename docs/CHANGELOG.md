@@ -9,3 +9,4 @@
 - 2026-12-02 v1.3.1: Removed page footers across all views and increased navbar height (`68px` desktop / `60px` mobile), brand logo, link typography (`15.5px`), and icon sizes (`19px` nav / `22px` mobile toggle).
 - 2026-12-02 v1.3.2: Enhanced Home hero aesthetics with larger typography, warm banana-gold title accent, concentric mascot halo rings, bigger CTA controls, and three highlight pills (`3 Timed Tiers`, `Streak Combos`, `Live Top 10`) while keeping `.bg-scene` and the navbar unchanged.
 - 2026-12-03 v1.3.3: Replaced verbose academic README with a concise, clean GitHub README covering features, how to play, setup instructions, tech stack, and project structure.
+- 2026-12-03 v1.3.4: Updated README footer credit line for CIS046-3 Software For Enterprise (University of Bedfordshire) - Bibek Shrestha.

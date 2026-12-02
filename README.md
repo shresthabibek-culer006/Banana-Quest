@@ -67,4 +67,5 @@ Then open **http://localhost:3000** in your browser.
 
 ---
 
-*Built for CIS046-3 Software For Enterprise (University of Bedfordshire). AI-assisted code reviewed, understood, and tested by the student.*
+I built this Webapp game for my University assignment  
+CIS046-3 Software For Enterprise (University of Bedfordshire) - Bibek Shrestha
