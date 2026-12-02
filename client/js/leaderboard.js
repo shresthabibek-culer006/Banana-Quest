@@ -1,4 +1,4 @@
-// Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1.
+
 
 /**
  * Leaderboard Client Controller

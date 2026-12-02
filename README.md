@@ -1,5 +1,3 @@
-<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
-
 # Banana Quest 🍌
 
 **University of Bedfordshire**  
@@ -148,12 +146,15 @@ All third-party dependencies are documented in [`docs/REFERENCES.md`](docs/REFER
   - `v0.3.0`: Functional gameplay loop, score saving, and leaderboard.
   - `v1.0.0`: Complete enterprise release with player profiles, responsive UI, and full documentation.
 - **Component Organization:**
-  - [`db.js`](db.js): Database initialization and SQLite schema definition.
-  - [`server.js`](server.js): Server-side REST controllers, security middleware, and proxies.
-  - [`middleware/auth.js`](middleware/auth.js): Isolated access control guards.
-  - [`js/api.js`](js/api.js): Client-side HTTP abstraction layer.
-  - [`js/game.js`](js/game.js): Event-driven gameplay engine.
-  - [`js/leaderboard.js`](js/leaderboard.js) & [`js/profile.js`](js/profile.js): Dedicated presentation controllers.
+  - [`server/config/config.js`](server/config/config.js): Environment, session, API URL, and database path configuration.
+  - [`server/database/db.js`](server/database/db.js): Database initialization and SQLite schema definition (`server/database/data/banana.db`).
+  - [`server/app.js`](server/app.js) & [`server/server.js`](server/server.js): Express application setup and server entry point.
+  - [`server/routes/`](server/routes/) & [`server/controllers/`](server/controllers/): Modular REST routes and request handlers.
+  - [`server/middleware/auth.js`](server/middleware/auth.js): Isolated access control guards.
+  - [`client/pages/`](client/pages/) & [`client/css/style.css`](client/css/style.css): HTML views and stylesheet.
+  - [`client/js/api.js`](client/js/api.js): Client-side HTTP abstraction layer.
+  - [`client/js/game.js`](client/js/game.js): Event-driven gameplay engine.
+  - [`client/js/leaderboard.js`](client/js/leaderboard.js) & [`client/js/profile.js`](client/js/profile.js): Dedicated presentation controllers.
 
 ---
 
@@ -165,7 +166,7 @@ All third-party dependencies are documented in [`docs/REFERENCES.md`](docs/REFER
   - **Temporal Timer Events:** JavaScript's `setInterval()` generates timer tick events every 100 milliseconds to calculate remaining time, animate the `#timerBar` width, and dispatch `handleTimeout()` if the clock hits 0.
 - **Event Handling Rationale:**
   - Asynchronous event handlers (`async/await`) decouple the single-threaded JavaScript execution context from long-running network operations, ensuring the browser UI never freezes during HTTP requests to the server or Banana API.
-  - Code references: Marked throughout with `// EVENT: ...` comments in [`js/game.js`](js/game.js), [`js/auth.js`](js/auth.js), [`js/nav.js`](js/nav.js), [`js/leaderboard.js`](js/leaderboard.js), and [`js/profile.js`](js/profile.js).
+  - Code references: Marked throughout with `// EVENT: ...` comments in [`client/js/game.js`](client/js/game.js), [`client/js/auth.js`](client/js/auth.js), [`client/js/nav.js`](client/js/nav.js), [`client/js/leaderboard.js`](client/js/leaderboard.js), and [`client/js/profile.js`](client/js/profile.js).
 
 ---
 
@@ -175,12 +176,12 @@ All third-party dependencies are documented in [`docs/REFERENCES.md`](docs/REFER
 - **The CORS Problem & Browser Same-Origin Policy:**
   - Browsers enforce the **Same-Origin Policy (SOP)**: client-side JavaScript executing on `http://localhost:3000` is blocked from making cross-origin fetch requests to `http://marcconrad.com` unless the remote server explicitly supplies `Access-Control-Allow-Origin` headers. Because the external API does not include open CORS headers for arbitrary browser clients, direct browser requests fail with CORS violations.
 - **Server-Side Proxy Solution:**
-  - Express acts as a backend proxy in [`server.js`](server.js#L140-L170). Node.js backend environments are server-to-server and are **not** restricted by browser SOP/CORS rules.
+  - Express acts as a backend proxy in [`server/controllers/game.controller.js`](server/controllers/game.controller.js). Node.js backend environments are server-to-server and are **not** restricted by browser SOP/CORS rules.
 - **Enterprise Anti-Cheat Security Architecture:**
   - In a standard game, sending the external API response directly to the client exposes `data.solution` in the browser's Network tab or JavaScript memory, enabling players to trivially inspect answers.
   - **Banana Quest Solution:** The Express server intercepts the API response, stores the numeric solution (`data.solution`) and an issuance timestamp (`issuedAt`) inside the server's session store, and returns **only** `question` (the image URL) to the browser.
   - When the player submits an answer to `POST /api/answer`, the server verifies the answer against the session-stored secret and checks elapsed time.
-  - Code references: Marked throughout with `// INTEROP: ...` in [`server.js`](server.js) and [`js/api.js`](js/api.js).
+  - Code references: Marked throughout with `// INTEROP: ...` in [`server/controllers/game.controller.js`](server/controllers/game.controller.js) and [`client/js/api.js`](client/js/api.js).
 
 ---
 
@@ -203,7 +204,7 @@ All third-party dependencies are documented in [`docs/REFERENCES.md`](docs/REFER
     - *JWT (JSON Web Tokens):* Cryptographically signed tokens stored entirely on the client and verified via public/private keys. Advantage: completely stateless and horizontally scalable across distributed microservices. Disadvantage: token revocation before expiration requires token blacklisting.
   - **Federated Identity & OAuth 2.0 / OpenID Connect:**
     - Delegation of authentication to trusted Identity Providers (e.g. Google Sign-In, GitHub OAuth). Eliminates password storage liability on the enterprise application and offers Multi-Factor Authentication (MFA) out of the box.
-- **Code references:** Marked throughout with `// AUTH: ...` in [`server.js`](server.js), [`middleware/auth.js`](middleware/auth.js), and [`db.js`](db.js).
+- **Code references:** Marked throughout with `// AUTH: ...` in [`server/controllers/auth.controller.js`](server/controllers/auth.controller.js), [`server/middleware/auth.js`](server/middleware/auth.js), and [`server/database/db.js`](server/database/db.js).
 
 ---
 
