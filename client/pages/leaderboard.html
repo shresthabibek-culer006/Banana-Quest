@@ -1,34 +1,31 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Leaderboard — Banana Quest</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <!-- Ambient Animated Glow Blobs (Pure CSS) -->
-  <div class="bg-decorations">
-    <div class="bg-blob bg-blob-1"></div>
-    <div class="bg-blob bg-blob-2"></div>
-    <div class="bg-blob bg-blob-3"></div>
-  </div>
-
   <!-- Dynamic Navigation Bar Mount Point -->
   <div id="navbarRoot"></div>
 
-  <main class="main-content">
-    <div class="container" style="max-width: 860px;">
-      <div class="card">
-        <div style="text-align: center; margin-bottom: 1.8rem;">
-          <div class="brand-icon" style="font-size: 3.2rem; margin-bottom: 0.4rem;">🏆</div>
-          <h2>Global Leaderboard</h2>
-          <p class="auth-subtitle" style="margin-bottom: 0;">Top 10 players ranked by their single highest score.</p>
-        </div>
+  <main class="main-content band-main">
+    <section class="sunburst-header">
+      <div class="sunburst-content">
+        <img src="/assets/images/trophy.svg" alt="Leaderboard Trophy" class="sunburst-trophy">
+        <h1 class="sunburst-title">Leaderboard</h1>
+        <p class="sunburst-subtitle">Top 10 players ranked by highest score</p>
+      </div>
+    </section>
 
+    <div class="container overlap-sheet" style="max-width: 900px;">
+      <div class="card">
         <!-- Dynamic Loading State -->
-        <div id="leaderboardLoading" class="puzzle-spinner" style="padding: 3rem 0;">
-          <span class="spinner-icon">🍌</span>
+        <div id="leaderboardLoading" class="puzzle-spinner" style="padding: 40px 0;">
+          <div class="spinner-ring"></div>
           <span>Loading leaderboard scores...</span>
         </div>
 
@@ -37,9 +34,9 @@
           <table class="table">
             <thead>
               <tr>
-                <th style="width: 70px;">Rank</th>
+                <th style="width: 84px;">Rank</th>
                 <th>Player</th>
-                <th>High Score</th>
+                <th>Score</th>
                 <th>Difficulty</th>
                 <th>Solved</th>
                 <th>Date</th>
@@ -53,14 +50,20 @@
 
         <!-- Empty State (Shown when no scores exist) -->
         <div id="leaderboardEmpty" class="empty-state" style="display: none;">
-          <div class="empty-state-icon">🍌</div>
+          <img src="/assets/images/empty-state.svg" alt="" class="empty-state-img">
           <h3>No High Scores Yet</h3>
-          <p>Be the first player to complete a run and establish the enterprise benchmark!</p>
-          <a href="/game.html" class="btn btn-primary">Play Now</a>
+          <p>Be the first player to complete a run and claim Rank 1.</p>
+          <a href="/game.html" class="btn btn-primary">
+            <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
+            <span>Play Now</span>
+          </a>
         </div>
 
-        <div style="text-align: center; margin-top: 1.5rem;">
-          <a href="/game.html" class="btn btn-primary">Start New Run 🍌</a>
+        <div style="text-align: center; margin-top: 24px;">
+          <a href="/game.html" class="btn btn-primary">
+            <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
+            <span>Play New Run</span>
+          </a>
         </div>
       </div>
     </div>
@@ -73,6 +76,7 @@
   </footer>
 
   <script src="/js/nav.js"></script>
+  <script src="/js/navbar.js"></script>
   <script src="/js/leaderboard.js"></script>
 </body>
 </html>

@@ -1,0 +1,12 @@
+<!-- Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0B3D2E"/>
+  <g transform="translate(6, 6) scale(0.8125)">
+    <path d="M12 46C18 55 34 57 47 45C56 36 58 22 54 13C53 11 50 11 49 13C46 21 39 29 29 35C21 39 14 42 12 46Z" fill="#FFC83D"/>
+    <path d="M15 48C23 55 37 54 47 45C53 39 56 30 55 21C51 31 44 38 35 43C27 47 20 48 15 48Z" fill="#F5A623"/>
+    <path d="M23 41C31 38 39 32 45 24" stroke="#FFF4C2" stroke-width="3" stroke-linecap="round"/>
+    <path d="M54 13L57 8C57.6 7 57 6 55.8 6.2L51.5 8.5C50.5 9.2 50 10.5 50.8 11.8L54 13Z" fill="#7A5230"/>
+    <circle cx="12.5" cy="46.5" r="2.2" fill="#7A5230"/>
+    <path d="M19 14L21 19L26 21L21 23L19 28L17 23L12 21L17 19Z" fill="#00C569"/>
+  </g>
+</svg>

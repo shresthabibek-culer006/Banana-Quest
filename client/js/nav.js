@@ -1,4 +1,4 @@
-
+// Generated with Antigravity (AI), reviewed and understood by me. Part of CIS046-3 Assignment 1.
 
 /**
  * Shared Dynamic Navigation Bar
@@ -18,45 +18,67 @@ document.addEventListener("DOMContentLoaded", async () => {
     const data = await response.json();
     const isLoggedIn = data.loggedIn;
     const user = data.user;
+    const initial = user && user.username ? user.username.trim().charAt(0).toUpperCase() : "P";
 
     navContainer.innerHTML = `
       <nav class="navbar">
         <div class="container nav-container">
           <a href="/index.html" class="brand">
-            <svg class="banana-nav-svg" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="80" cy="80" r="70" fill="url(#bananaNavGlow)" opacity="0.6"/>
-              <path d="M42 118C52 128 85 132 115 106C132 91 138 68 135 48C134 42 128 40 124 44C118 50 102 62 82 72C60 82 46 98 42 118Z" fill="url(#bananaNavGrad)" stroke="#D48800" stroke-width="3"/>
-              <path d="M48 114C56 122 84 124 108 102C122 90 127 72 126 56C112 68 96 78 76 86C58 94 50 104 48 114Z" fill="#FFF9C4" opacity="0.5"/>
-              <path d="M135 48L144 38C145 37 144 34 142 34C138 34 133 36 129 40L124 44" fill="#689F38"/>
-              <rect x="85" y="55" width="22" height="15" rx="5" fill="#14141A" stroke="#FFE082" stroke-width="2" transform="rotate(-18 85 55)"/>
-              <rect x="106" y="48" width="22" height="15" rx="5" fill="#14141A" stroke="#FFE082" stroke-width="2" transform="rotate(-18 106 48)"/>
-              <line x1="102" y1="52" x2="108" y2="50" stroke="#FFE082" stroke-width="2.5"/>
-              <defs>
-                <radialGradient id="bananaNavGlow" cx="0.5" cy="0.5" r="0.5">
-                  <stop offset="0%" stop-color="#FFD54F" stop-opacity="0.6"/>
-                  <stop offset="100%" stop-color="#FF9800" stop-opacity="0"/>
-                </radialGradient>
-                <linearGradient id="bananaNavGrad" x1="42" y1="120" x2="135" y2="45" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#FF9800"/>
-                  <stop offset="50%" stop-color="#FFEB3B"/>
-                  <stop offset="100%" stop-color="#FFF59D"/>
-                </linearGradient>
-              </defs>
-            </svg>
-            <span>Banana Quest</span>
+            <img src="/assets/images/logo-full.svg" alt="Banana Quest" class="brand-logo-img">
           </a>
-          <ul class="nav-links">
+
+          <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="lucide-icon icon-md" id="mobileMenuIcon" style="--icon-url: url('/assets/icons/menu.svg');"></span>
+          </button>
+
+          <ul class="nav-links" id="navLinksList">
             ${isLoggedIn ? `
-              <li><span class="user-badge">${user.provider === 'google' ? '🌐 ' : '👤 '}${escapeHtml(user.username)}</span></li>
-              <li><a href="/game.html" class="nav-link ${currentPath.includes('game') ? 'active' : ''}">Play</a></li>
-              <li><a href="/leaderboard.html" class="nav-link ${currentPath.includes('leaderboard') ? 'active' : ''}">Leaderboard</a></li>
-              <li><a href="/profile.html" class="nav-link ${currentPath.includes('profile') ? 'active' : ''}">Profile</a></li>
-              <li><a href="#" id="logoutBtn" class="nav-link">Logout</a></li>
+              <li>
+                <a href="/game.html" class="nav-link ${currentPath.includes('game') ? 'active' : ''}">
+                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
+                  <span>Play</span>
+                </a>
+              </li>
+              <li>
+                <a href="/leaderboard.html" class="nav-link ${currentPath.includes('leaderboard') ? 'active' : ''}">
+                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/trophy.svg');"></span>
+                  <span>Leaderboard</span>
+                </a>
+              </li>
+              <li>
+                <a href="/profile.html" class="nav-link ${currentPath.includes('profile') ? 'active' : ''}">
+                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/user.svg');"></span>
+                  <span>Profile</span>
+                </a>
+              </li>
+              <li>
+                <span class="user-badge">
+                  <span class="user-avatar-dot">${escapeHtml(initial)}</span>
+                  <span>${escapeHtml(user.username)}</span>
+                </span>
+              </li>
+              <li>
+                <button type="button" id="logoutBtn" class="btn-logout">
+                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/log-out.svg');"></span>
+                  <span>Log out</span>
+                </button>
+              </li>
             ` : `
-              <li><a href="/index.html" class="nav-link ${currentPath === '/' || currentPath.includes('index') ? 'active' : ''}">Home</a></li>
-              <li><a href="/leaderboard.html" class="nav-link ${currentPath.includes('leaderboard') ? 'active' : ''}">Leaderboard</a></li>
-              <li><a href="/login.html" class="nav-link ${currentPath.includes('login') ? 'active' : ''}">Sign In</a></li>
-              <li><a href="/register.html" class="btn btn-primary" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Register</a></li>
+              <li>
+                <a href="/index.html" class="nav-link ${currentPath === '/' || currentPath.includes('index') ? 'active' : ''}">Home</a>
+              </li>
+              <li>
+                <a href="/leaderboard.html" class="nav-link ${currentPath.includes('leaderboard') ? 'active' : ''}">
+                  <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/trophy.svg');"></span>
+                  <span>Leaderboard</span>
+                </a>
+              </li>
+              <li>
+                <a href="/login.html" class="nav-link ${currentPath.includes('login') ? 'active' : ''}">Sign in</a>
+              </li>
+              <li>
+                <a href="/register.html" class="nav-signup-btn">Sign up</a>
+              </li>
             `}
           </ul>
         </div>

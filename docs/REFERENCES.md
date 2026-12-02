@@ -40,5 +40,21 @@ This project relies on the following third-party libraries, services, and extern
 
 ### 6. Google Fonts
 - **Source:** Google Fonts (`https://fonts.google.com`)
-- **Fonts Used:** `Fredoka` (display/headings) & `Inter` (body copy)
-- **Purpose:** Typography styling for modern, approachable user experience.
+- **Fonts Used:** `Poppins` (weights 400, 500, 600, 700)
+- **License:** SIL Open Font License 1.1 (OFL)
+- **Purpose:** Primary UI typography across headings, labels, buttons, and body copy.
+
+---
+
+### 7. Lucide Icons
+- **Package / Source:** `lucide-static` (`https://lucide.dev` / `https://github.com/lucide-icons/lucide`)
+- **License:** ISC License
+- **Files Used:** Local SVG icon assets stored in `client/assets/icons/` (`play.svg`, `trophy.svg`, `user.svg`, `log-out.svg`, `menu.svg`, `x.svg`, `clock.svg`, `heart.svg`, `flame.svg`, `target.svg`, `star.svg`, `award.svg`, `gamepad.svg`, `check.svg`, `lock.svg`, `eye.svg`, `eye-off.svg`, `alert-circle.svg`).
+- **Purpose:** Consistent flat vector UI iconography without CDN dependencies.
+
+---
+
+### 8. Custom Banana Quest SVG Assets
+- **Author:** Student Developer + Antigravity (AI) (drawn as original flat geometric SVG artwork for CIS046-3 Assignment 1)
+- **Files Created:** `client/assets/images/logo-full.svg`, `client/assets/images/logo-icon.svg`, `client/assets/images/favicon.svg`, `client/assets/images/trophy.svg`, `client/assets/images/empty-state.svg`.
+- **Purpose:** Brand identity, navigation logo, browser favicon, game-over/leaderboard trophy header, and empty-state illustration.
