@@ -13,12 +13,14 @@
   <div id="navbarRoot"></div>
 
   <main class="main-content bg-scene">
-    <section class="trophy-glow-stage">
+    <section class="trophy-glow-stage leaderboard-header">
       <div class="trophy-glow-wrap">
         <img src="/assets/images/trophy.svg" alt="Leaderboard Trophy" class="sunburst-trophy">
       </div>
-      <h1 class="scene-title">Leaderboard</h1>
-      <p class="scene-subtitle">Top 10 players ranked by highest score</p>
+      <div>
+        <h1 class="scene-title">Leaderboard</h1>
+        <p class="scene-subtitle">Top 10 players ranked by highest score</p>
+      </div>
     </section>
 
     <div class="container" style="max-width: 900px;">
@@ -30,7 +32,7 @@
         </div>
 
         <!-- Leaderboard Table -->
-        <div id="tableContainer" class="table-wrapper" style="display: none;">
+        <div id="tableContainer" class="table-wrapper leaderboard-table-wrap" style="display: none;">
           <table class="table">
             <thead>
               <tr>
@@ -59,7 +61,7 @@
           </a>
         </div>
 
-        <div style="text-align: center; margin-top: 24px;">
+        <div style="text-align: center; margin-top: 12px;">
           <a href="/game.html" class="btn btn-primary">
             <span class="lucide-icon icon-sm" style="--icon-url: url('/assets/icons/play.svg');"></span>
             <span>Play New Run</span>
@@ -68,6 +70,12 @@
       </div>
     </div>
   </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>University of Bedfordshire &bull; CIS046-3 Software For Enterprise &bull; Made by Bibek Shrestha</p>
+    </div>
+  </footer>
 
   <script src="/js/nav.js"></script>
   <script src="/js/navbar.js"></script>
